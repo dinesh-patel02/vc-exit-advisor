@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VC Exit Advisor</title>
+<style>
+  :root{
+    --ink:#0E1A24;
+    --panel:#132430;
+    --panel-2:#182D3B;
+    --line:#25404F;
+    --gold:#C9A961;
+    --gold-dim:#8A7440;
+    --text:#E7EEF2;
+    --text-dim:#93A7B3;
+    --good:#5FAE7A;
+    --mid:#C9A961;
+    --low:#B96A5A;
+    --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+    --serif: 'Source Serif Pro', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--ink); color:var(--text);
+    font-family:var(--sans); line-height:1.5;
+  }
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+Pro:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+  header{
+    border-bottom:1px solid var(--line);
+    padding:28px 40px;
+    display:flex; align-items:baseline; justify-content:space-between;
+    background:linear-gradient(180deg, var(--panel) 0%, var(--ink) 100%);
+  }
+  .brand{ display:flex; align-items:baseline; gap:12px;}
+  .brand .mark{
+    font-family:var(--mono); color:var(--gold); font-size:13px; letter-spacing:.15em;
+    border:1px solid var(--gold-dim); padding:3px 8px; border-radius:2px;
+  }
+  h1{ font-family:var(--serif); font-weight:700; font-size:22px; margin:0; letter-spacing:.01em; }
+  .tagline{ color:var(--text-dim); font-size:13px; font-family:var(--mono);}
+
+  nav{ display:flex; gap:4px; }
+  nav button{
+    background:none; border:none; color:var(--text-dim); font-family:var(--sans);
+    font-size:14px; padding:8px 14px; cursor:pointer; border-radius:4px;
+  }
+  nav button.active{ color:var(--gold); background:var(--panel-2); }
+
+  main{ max-width:1120px; margin:0 auto; padding:40px; }
+  .view{ display:none; }
+  .view.active{ display:block; animation:fade .25s ease; }
+  @keyframes fade{ from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);} }
+
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+  @media (max-width:900px){ .grid{ grid-template-columns:1fr; } }
+
+  .panel{
+    background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:28px;
+  }
+  .panel h2{ font-family:var(--serif); font-size:17px; margin:0 0 20px; color:var(--gold); font-weight:600;}
+
+  label{ display:block; font-size:12px; color:var(--text-dim); margin:16px 0 6px; font-family:var(--mono); text-transform:uppercase; letter-spacing:.06em;}
+  label:first-of-type{ margin-top:0; }
+  input, select{
+    width:100%; background:var(--panel-2); border:1px solid var(--line); color:var(--text);
+    padding:10px 12px; border-radius:5px; font-size:14px; font-family:var(--sans);
+  }
+  input:focus, select:focus{ outline:none; border-color:var(--gold-dim); }
+
+  .btn{
+    margin-top:24px; width:100%; background:var(--gold); color:var(--ink); border:none;
+    padding:13px; border-radius:5px; font-weight:600; font-size:14px; cursor:pointer;
+    font-family:var(--sans); transition:opacity .15s;
+  }
+  .btn:hover{ opacity:.9; }
+  .btn:disabled{ opacity:.5; cursor:default; }
+
+  .result-empty{ color:var(--text-dim); font-size:14px; padding:40px 0; text-align:center; font-family:var(--mono);}
+
+  .score-row{ display:flex; align-items:center; gap:18px; margin-bottom:22px;}
+  .score-num{ font-family:var(--serif); font-size:44px; font-weight:700; color:var(--gold); }
+  .score-band{ font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; padding:4px 10px; border-radius:3px; border:1px solid; }
+  .band-high{ color:var(--good); border-color:var(--good); }
+  .band-mid{ color:var(--mid); border-color:var(--mid); }
+  .band-low{ color:var(--low); border-color:var(--low); }
+
+  .bar-track{ height:6px; background:var(--panel-2); border-radius:3px; overflow:hidden; margin-bottom:24px;}
+  .bar-fill{ height:100%; background:var(--gold); transition:width .5s ease; }
+
+  .playbook-title{ font-family:var(--serif); font-size:18px; color:var(--text); margin:0 0 8px; }
+  .playbook-reasoning{ color:var(--text-dim); font-size:14px; margin:0 0 14px; }
+  .playbook-alt{ font-size:13px; color:var(--text-dim); border-top:1px solid var(--line); padding-top:14px; }
+  .playbook-alt b{ color:var(--text); }
+
+  .meta-row{ display:flex; gap:16px; margin-top:20px; padding-top:16px; border-top:1px solid var(--line); font-family:var(--mono); font-size:11px; color:var(--text-dim); }
+
+  .case-card{ background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:26px; margin-bottom:20px; }
+  .case-card h3{ font-family:var(--serif); font-size:19px; margin:0 0 4px; color:var(--gold); }
+  .case-card .sub{ font-family:var(--mono); font-size:12px; color:var(--text-dim); margin-bottom:14px; }
+  .case-card p{ font-size:14px; color:var(--text); margin:0 0 10px; }
+  .case-tag{ display:inline-block; font-family:var(--mono); font-size:11px; background:var(--panel-2); color:var(--gold); padding:3px 9px; border-radius:3px; margin-right:6px; margin-bottom:12px;}
+
+  .disclosure{
+    font-family:var(--mono); font-size:12px; color:var(--text-dim); background:var(--panel);
+    border:1px solid var(--line); border-radius:6px; padding:16px 18px; margin-top:32px; line-height:1.7;
+  }
+  .disclosure b{ color:var(--gold); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span class="mark">VCX</span>
+    <div>
+      <h1>VC Exit Advisor</h1>
+      <div class="tagline">predictive scoring + exit-strategy reasoning</div>
+    </div>
+  </div>
+  <nav>
+    <button class="active" data-view="predict">Predictor</button>
+    <button data-view="cases">Case Studies</button>
+    <button data-view="about">Model &amp; Data</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- PREDICT VIEW -->
+  <section class="view active" id="view-predict">
+    <div class="grid">
+      <div class="panel">
+        <h2>Investment Profile</h2>
+        <form id="predict-form">
+          <label>Founded year</label>
+          <input type="number" id="founded_year" value="2018" min="1990" max="2026" required>
+
+          <label>Total equity funding raised (USD)</label>
+          <input type="number" id="total_equity_funding_usd" value="15000000" min="0" required>
+
+          <label>Company age at last funding (years)</label>
+          <input type="number" id="company_age_at_last_funding" value="5" min="0" max="40" step="0.5" required>
+
+          <label>Country</label>
+          <select id="country" required></select>
+
+          <label>Sector</label>
+          <select id="sector_clean" required></select>
+
+          <label>Lead investor type</label>
+          <select id="investor_type" required></select>
+
+          <button type="submit" class="btn" id="submit-btn">Score this investment</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h2>Prediction &amp; Playbook</h2>
+        <div id="result-area">
+          <div class="result-empty">Enter a profile and run the model to see a prediction.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES VIEW -->
+  <section class="view" id="view-cases">
+    <div class="case-card">
+      <div class="case-tag">SECONDARY SALE</div>
+      <h3>3one4 Capital &rarr; Toddle</h3>
+      <div class="sub">EdTech SaaS · Seed investment ~$200-250K · Exited post Series A · 6.6x return</div>
+      <p>3one4 Capital invested in Toddle's seed round in 2020, backing a collaborative teaching platform used across 100+ countries. Rather than holding through further rounds, the firm exited via a secondary sale shortly after Toddle's $17M Series A led by Sequoia Capital India &mdash; driven by the closing of an older fund rather than any weakness in Toddle's growth.</p>
+      <p style="color:var(--text-dim)"><b>Why not IPO or liquidation?</b> Toddle was too early-stage for a public listing, and its strong growth (even through an edtech funding downturn) ruled out liquidation entirely. The secondary sale let 3one4 realize a strong return without forcing Toddle's hand on timing.</p>
+    </div>
+
+    <div class="case-card">
+      <div class="case-tag">M&amp;A CANDIDATE</div>
+      <h3>The Souled Store</h3>
+      <div class="sub">D2C pop-culture apparel · 21 physical stores · Series C, ~$98.6M valuation</div>
+      <p>A capital-efficient D2C brand with founders still holding a majority stake (59%) and a modest, disciplined cap table. Positioned as a strategic acquisition target for a larger apparel or retail conglomerate looking to buy an established, profitable niche brand rather than build one.</p>
+    </div>
+
+    <div class="case-card">
+      <div class="case-tag">LATE-STAGE / IPO TRACK</div>
+      <h3>Urban Company</h3>
+      <div class="sub">Home-services marketplace · $440.9M+ raised across Series A&ndash;G · $2.18B valuation</div>
+      <p>Backed by a deep bench of institutional investors (Tiger Global, Accel, Vy Capital, Prosus) across seven priced rounds, Urban Company represents the profile most likely to pursue an IPO: large capital base, long operating history, and investor composition that typically precedes a public listing.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT VIEW -->
+  <section class="view" id="view-about">
+    <div class="panel" id="about-content">
+      <h2>How this works</h2>
+      <p style="color:var(--text-dim); font-size:14px;">Loading model details...</p>
+    </div>
+  </section>
+
+  <div class="disclosure">
+    <b>Data &amp; model disclosure:</b> Trained on 1,070 startups extracted from Tracxn.
+    "High outcome" = Acquired, Public, or Acqui-hired. Fields that only exist
+    <i>after</i> an exit (acquisition price/date, IPO date, current company stage)
+    are excluded from the model inputs to prevent the model from trivially
+    learning the label from itself. The exit-strategy playbook is a separate,
+    rule-based reasoning layer informed by qualitative case-study research, not
+    part of the trained model.
+  </div>
+</main>
+
+<script>
+const API = '';
+
+// --- Nav ---
+document.querySelectorAll('nav button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+    document.getElementById('view-'+btn.dataset.view).classList.add('active');
+  });
+});
+
+// --- Load metadata to populate dropdowns + about panel ---
+let META = null;
+fetch(API+'/api/metadata').then(r=>r.json()).then(data=>{
+  META = data;
+  fillSelect('country', data.category_options.country);
+  fillSelect('sector_clean', data.category_options.sector_clean);
+  fillSelect('investor_type', data.category_options.investor_type);
+
+  const perf = data.model_performance.find(m=>m.model===data.model_name);
+  const sortedModels = [...data.model_performance].sort((a,b)=>b.cv_mean_auc - a.cv_mean_auc);
+  const rows = sortedModels.map(m=>`
+    <tr style="${m.model===data.model_name ? 'color:var(--gold);' : 'color:var(--text-dim);'}">
+      <td style="padding:8px 12px 8px 0;">${m.model}${m.model===data.model_name ? ' ★' : ''}</td>
+      <td style="padding:8px 12px; font-family:var(--mono);">${m.cv_mean_auc}</td>
+      <td style="padding:8px 12px; font-family:var(--mono);">${(m.test_accuracy*100).toFixed(1)}%</td>
+      <td style="padding:8px 0; font-family:var(--mono);">${m.f1}</td>
+    </tr>`).join('');
+
+  document.getElementById('about-content').innerHTML = `
+    <h2>How this works</h2>
+    <p style="font-size:14px; color:var(--text);">Five classifiers were trained and compared on the same
+    1,070-startup dataset: Logistic Regression, k-Nearest Neighbors, Decision Tree, Random Forest, and a
+    Multi-layer Perceptron. <b>Random Forest performed best</b> on 5-fold cross-validated AUC, so it's the
+    model this app serves live at <code>/api/predict</code> - not a hardcoded formula.</p>
+
+    <label style="margin-top:24px;">Model comparison (5-fold CV)</label>
+    <table style="width:100%; border-collapse:collapse; font-size:13px; margin-top:8px;">
+      <thead><tr style="color:var(--text-dim); text-align:left; border-bottom:1px solid var(--line);">
+        <th style="padding:6px 12px 6px 0;">Model</th><th style="padding:6px 12px;">CV AUC</th>
+        <th style="padding:6px 12px;">Accuracy</th><th style="padding:6px 0;">F1</th>
+      </tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+
+    <label style="margin-top:24px;">Features used</label>
+    <div style="font-size:13px; color:var(--text-dim);">founded_year, log(total funding), company age at last funding, country, sector, investor type</div>
+    <label>Explicitly excluded (leakage)</label>
+    <div style="font-size:13px; color:var(--text-dim);">${data.excluded_leakage_columns.join(', ')}</div>
+  `;
+});
+
+function fillSelect(id, options){
+  const el = document.getElementById(id);
+  el.innerHTML = options.map(o=>`<option value="${o}">${o}</option>`).join('');
+}
+
+// --- Predict ---
+document.getElementById('predict-form').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const btn = document.getElementById('submit-btn');
+  btn.disabled = true; btn.textContent = 'Scoring...';
+
+  const payload = {
+    founded_year: parseInt(document.getElementById('founded_year').value),
+    total_equity_funding_usd: parseFloat(document.getElementById('total_equity_funding_usd').value),
+    company_age_at_last_funding: parseFloat(document.getElementById('company_age_at_last_funding').value),
+    country: document.getElementById('country').value,
+    sector_clean: document.getElementById('sector_clean').value,
+    investor_type: document.getElementById('investor_type').value,
+  };
+
+  try{
+    const res = await fetch(API+'/api/predict', {
+      method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)
+    });
+    if(!res.ok){ throw new Error('Request failed'); }
+    const data = await res.json();
+    renderResult(data);
+  }catch(err){
+    document.getElementById('result-area').innerHTML = `<div class="result-empty">Something went wrong: ${err.message}</div>`;
+  }finally{
+    btn.disabled = false; btn.textContent = 'Score this investment';
+  }
+});
+
+function renderResult(data){
+  const pct = Math.round(data.high_outcome_probability*100);
+  const bandClass = data.confidence_band.startsWith('High') ? 'band-high' : data.confidence_band.startsWith('Moderate') ? 'band-mid' : 'band-low';
+
+  document.getElementById('result-area').innerHTML = `
+    <div class="score-row">
+      <div class="score-num">${pct}%</div>
+      <div class="score-band ${bandClass}">${data.confidence_band}</div>
+    </div>
+    <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+
+    <div class="playbook-title">${data.playbook.primary_recommendation}</div>
+    <p class="playbook-reasoning">${data.playbook.reasoning}</p>
+    <div class="playbook-alt"><b>Alternative:</b> ${data.playbook.alternative}</div>
+
+    <div class="meta-row">
+      <span>MODEL: ${data.model_used}</span>
+      <span>CV AUC: ${data.model_cv_auc}</span>
+    </div>
+  `;
+}
+</script>
+
+</body>
+</html>

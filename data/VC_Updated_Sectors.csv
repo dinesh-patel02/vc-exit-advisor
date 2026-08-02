@@ -1,0 +1,1071 @@
+company_name,founded_year,country,sector_clean,total_equity_funding_usd,log_funding,company_stage,stage_ord,investor_type,company_age_at_last_funding,acquisition_price_usd,acquisition_date,ipo_date,high_outcome
+SEMrush,2008,United States,Enterprise Applications,40000000.0,17.50439003707821,Acquired,3.0,Corporate/Other,10.0,1900000000,11/19/2025,03/25/2021,1
+Matterport,2011,United States,High Tech,163000000.0,18.909260764906005,Acquired,3.0,Corporate/Other,9.0,1600000000,04/22/2024,02/05/2021,1
+Udemy,2010,United States,EdTech,274000000.0,19.42863866800198,Acquired,3.0,Corporate/Other,10.0,930000000,12/17/2025,10/29/2021,1
+Sumo Logic,2010,United States,Enterprise Infrastructure,346000000.0,19.661949335912173,Acquired,3.0,VC,9.0,1700000000,02/09/2023,08/24/2020,1
+Huya,2013,China,Other,537000000.0,20.101508654335337,Acquired,3.0,VC,5.0,262000000,04/27/2020,05/11/2018,1
+Cloudera,2008,United States,Enterprise Infrastructure,1040000000.0,20.76248655106123,Acquired,3.0,VC,8.0,1700000000,06/01/2021,04/28/2017,1
+Sezzle,2016,United States,FinTech,17500000.0,16.677711496036597,Acquired,3.0,Corporate/Other,5.0,352000000,02/27/2022,08/02/2019,1
+Tantan,2014,China,Consumer,120000000.0,18.603002309079653,Acquired,3.0,VC,4.0,735M,"Jun 21, 2017",-,1
+Meilishuo,2009,China,Consumer,30000000.0,17.216707972959764,Acquired,3.0,VC,7.0,3B,"Aug 12, 2014",-,1
+Ele.me,2008,China,Food and Agriculture Tech,2800000000.0,21.752885254484713,Acquired,3.0,VC,10.0,9.5B,Feb 2018,-,1
+Yidao Yongche,2010,China,Consumer,90000000.0,18.31532023940565,Acquired,3.0,VC,5.0,700M,"Apr 13, 2018",-,1
+AlloyX,2012,China,FinTech,12000000.0,16.300417291085605,Acquired,3.0,Corporate/Other,13.0,350M,"Feb 10, 2026",-,1
+iTutorGroup,2008,China,EdTech,315000000.0,19.56808319996451,Acquired,3.0,Corporate/Other,11.0,1.6B,"Nov 18, 2015",-,1
+Mango TV,2008,China,Other,679000000.0,20.336131686995724,Acquired,3.0,VC,9.0,1.4B,"May 30, 2019",-,1
+Daojia,2010,China,Food and Agriculture Tech,50000000.0,17.72753358339242,Acquired,3.0,Corporate/Other,7.0,61.7M,"Sep 16, 2014",-,1
+ZOLOZ,2012,China,FinTech,10500000.0,16.166885910365842,Acquired,3.0,VC,4.0,100M,2015,-,1
+Dajie,2008,China,Enterprise Applications,76000000.0,18.1462439114085,Acquired,3.0,VC,11.0,50.4M,Feb 2018,-,1
+Dada Group,2014,China,Consumer,950000000.0,20.671972543611492,Acquired,3.0,Corporate/Other,7.0,800M,"Nov 17, 2020","Jun 11, 2020",1
+Chindata,2015,China,Other,300000000.0,19.519293035953808,Acquired,3.0,Corporate/Other,10.0,4B,"Aug 10, 2020","Oct 05, 2020",1
+HashiCorp,2012,United States,Enterprise Infrastructure,349000000.0,19.67058248303203,Acquired,3.0,Corporate/Other,8.0,6400000000,04/25/2024,12/10/2021,1
+Orchard Therapeutics,2015,United Kingdom,Life Sciences,293000000.0,19.49568317039431,Acquired,3.0,VC,8.0,478000000,10/05/2023,11/02/2018,1
+6waves,2008,China,Other,52600000.0,17.778226696719344,Acquired,3.0,Corporate/Other,14.0,201M,"Aug 04, 2011",-,1
+BAIC New Energy,2009,China,Energy Tech,2120000000.0,21.47468192610203,Acquired,3.0,VC,9.0,4.03B,"Mar 08, 2018",-,1
+Cainiao,2013,China,Consumer,290000000.0,19.48539148439307,Acquired,3.0,Corporate/Other,4.0,801M,"Jul 11, 2018",-,1
+Mobike,2015,China,Consumer,925000000.0,20.64530429655778,Acquired,3.0,Corporate/Other,3.0,2.7B,"Dec 20, 2017",-,1
+Ximalaya,2012,China,Consumer,1250000000.0,20.94640938906062,Acquired,3.0,VC,13.0,2.4B,Dec 2020,-,1
+Slack,2009,United States,Enterprise Applications,1220000000.0,20.92211669651125,Acquired,3.0,Corporate/Other,11.0,27700000000,12/01/2020,06/21/2019,1
+OSL,2018,China,FinTech,14000000.0,16.454567959008102,Acquired,3.0,Corporate/Other,0.0,36M,"Jan 30, 2026","Apr 27, 2012",1
+365Scores,2008,China,Consumer,6700000.0,15.717618233614914,Acquired,3.0,VC,15.0,160M,"Sep 29, 2014",-,1
+Cocos,2011,China,Other,50000000.0,17.72753358339242,Acquired,3.0,Corporate/Other,14.0,72M,"Apr 11, 2022",-,1
+New Relic,2008,United States,Enterprise Infrastructure,196000000.0,19.093625222296833,Acquired,3.0,Corporate/Other,10.0,6500000000,07/31/2023,12/12/2014,1
+Gracell Bio,2017,China,Life Sciences,195000000.0,19.088510121656228,Acquired,3.0,VC,6.0,1.2B,"Aug 07, 2023","Jan 08, 2021",1
+Confluent,2014,United States,Enterprise Applications,456000000.0,19.93800336967164,Acquired,3.0,VC,6.0,11000000000,12/08/2025,06/24/2021,1
+Moneylion,2013,United States,FinTech,268000000.0,19.406497542206473,Acquired,3.0,Corporate/Other,6.0,1000000000,12/10/2024,08/14/2020,1
+CaratLane,2008,India,Consumer,57900000.0,17.87422795981438,Acquired,3.0,Corporate/Other,6.0,53.6M,05/06/2016,,1
+Athene,2009,United States,FinTech,1130000000.0,20.845483470555617,Acquired,3.0,Corporate/Other,11.0,11000000000,03/08/2021,12/09/2016,1
+Fisdom,2015,India,FinTech,60300000.0,17.91484267828116,Acquired,3.0,Corporate/Other,10.0,150M,05/16/2025,,1
+MADE.COM,2010,United Kingdom,Retail,136000000.0,18.72816545105327,Acquired,3.0,Corporate/Other,8.0,,11/09/2022,06/16/2021,1
+Glassbox,2010,United Kingdom,Enterprise Applications,70000000.0,18.064005814299346,Acquired,3.0,VC,15.0,,05/20/2024,06/10/2021,1
+Hutch,2011,United Kingdom,Other,5500000.0,15.520258832020865,Acquired,3.0,VC,6.0,275000000,12/08/2020,,1
+Citymapper,2011,United Kingdom,Consumer,60000000.0,17.909855136853043,Acquired,3.0,VC,10.0,100000000,03/16/2023,,1
+Covetrus,2010,United States,HealthTech,292000000.0,19.492264363657213,Acquired,3.0,Corporate/Other,10.0,,05/25/2022,02/08/2019,1
+Brigit,2017,United States,FinTech,38000000.0,17.453096744006448,Acquired,3.0,Corporate/Other,4.0,460000000,12/12/2024,,1
+Next Insurance,2016,United States,FinTech,1120000000.0,20.83659452314627,Acquired,3.0,VC,7.0,2600000000,03/20/2025,,1
+Recorded Future,2009,United States,Enterprise Infrastructure,72300000.0,18.096334700960252,Acquired,3.0,VC,13.0,2650000000,09/12/2024,,1
+Anna,2017,United Kingdom,FinTech,88300000.0,18.296250676899216,Acquired,3.0,Corporate/Other,8.0,21000000,05/14/2020,,1
+Huel,2015,United Kingdom,Food and Agriculture Tech,59000000.0,17.893048018819147,Acquired,3.0,Corporate/Other,8.0,1160000000,03/23/2026,,1
+Aldermore Bank,2009,United Kingdom,FinTech,218000000.0,19.20000562534052,Acquired,3.0,Corporate/Other,5.0,,10/13/2017,03/13/2015,1
+Ucommune,2015,China,Other,340000000.0,19.644456178515657,Acquired,3.0,Corporate/Other,5.0,,07/07/2020,11/07/2019,1
+KnowBe4,2010,United States,Enterprise Infrastructure,403000000.0,19.814447122392348,Acquired,3.0,Corporate/Other,9.0,,10/12/2022,04/22/2021,1
+Ebury,2009,United Kingdom,FinTech,374000000.0,19.739766358052602,Acquired,3.0,Corporate/Other,14.0,453000000,11/04/2019,,1
+Axios,2016,United States,Other,30000000.0,17.216707972959764,Acquired,3.0,Corporate/Other,5.0,525000000,08/08/2022,,1
+Armis,2015,United States,Enterprise Infrastructure,1170000000.0,20.880269586610776,Acquired,3.0,PE,10.0,7750000000,12/23/2025,,1
+Angel Studios,2013,United States,Other,97600000.0,18.39638806162922,Acquired,3.0,VC,11.0,110000000,02/26/2013,,1
+PropTiger,2011,India,Consumer,99000000.0,18.410630418199872,Acquired,3.0,Corporate/Other,6.0,10M,07/23/2025,,1
+OrganOx,2008,United Kingdom,Life Sciences,45400000.0,17.63102268503801,Acquired,3.0,Corporate/Other,17.0,1500000000,08/23/2025,,1
+Freetrade,2015,United Kingdom,FinTech,165000000.0,18.92145603792546,Acquired,3.0,Corporate/Other,8.0,196000000,01/16/2025,,1
+Curve,2015,United Kingdom,FinTech,323000000.0,19.593162884282904,Acquired,3.0,VC,10.0,158000000,11/14/2025,,1
+PureGym,2009,United Kingdom,HealthTech,412000000.0,19.836533909740986,Acquired,3.0,Corporate/Other,14.0,786000000,11/03/2017,,1
+Darktrace,2013,United Kingdom,Enterprise Infrastructure,239000000.0,19.291974114079885,Acquired,3.0,Corporate/Other,6.0,5320000000,04/26/2024,,1
+Naked Wines,2008,United Kingdom,Food and Agriculture Tech,10000000.0,16.118095750958314,Acquired,3.0,Corporate/Other,5.0,104000000,04/10/2015,,1
+Busuu,2008,United Kingdom,EdTech,11200000.0,16.231424425551033,Acquired,3.0,Corporate/Other,12.0,436000000,11/29/2021,,1
+FunPlus,2010,United States,Other,87000000.0,18.28141868811311,Acquired,3.0,Corporate/Other,4.0,1100000000,12/01/2015,,1
+Fynd,2012,India,Retail,16000000.0,16.588099342704055,Acquired,3.0,VC,6.0,42.7M,08/02/2019,,1
+Lifelong Online,2015,India,Retail,37100000.0,17.429127554531842,Acquired,3.0,Corporate/Other,11.0,507M,01/14/2022,,1
+Junglee Games,2010,India,Other,1940000.0,14.478199046503295,Acquired,3.0,Corporate/Other,4.0,67M,03/04/2021,,1
+Pepperfry,2011,India,Retail,325000000.0,19.599335743370936,Acquired,3.0,Corporate/Other,15.0,74.9M,09/19/2025,,1
+Citrus Pay,2011,India,FinTech,32500000.0,17.296750678069195,Acquired,3.0,Corporate/Other,4.0,130M,09/14/2016,,1
+Urban Ladder,2012,India,Retail,108000000.0,18.497641794347754,Acquired,3.0,VC,8.0,24.4M,11/14/2020,,1
+OZiva,2010,India,Food and Agriculture Tech,17300000.0,16.666217117271472,Acquired,3.0,VC,12.0,32M,12/08/2022,,1
+PlaySimple,2014,India,Other,4500000.0,15.319588176962746,Acquired,3.0,VC,2.0,509M,07/02/2021,,1
+ConfirmTkt,2014,India,Consumer,1210000.0,14.006131744018864,Acquired,3.0,VC,4.0,12.1M,02/04/2021,,1
+Industrious,2013,United States,Other,334000000.0,19.626651553934988,Acquired,3.0,VC,9.0,400000000,01/14/2025,,1
+Melio,2018,United States,FinTech,654000000.0,20.298617910950526,Acquired,3.0,VC,6.0,2500000000,06/24/2025,,1
+ClearScore,2015,United Kingdom,FinTech,294000000.0,19.499090328704316,Acquired,3.0,Corporate/Other,10.0,384000000,03/15/2018,,1
+GoCardless,2011,United Kingdom,FinTech,540000000.0,20.107079699374445,Acquired,3.0,Corporate/Other,11.0,1220000000,12/11/2025,,1
+Oculus,2012,United States,High Tech,107000000.0,18.488339401771974,Acquired,3.0,VC,10.0,2300000000,03/25/2014,,1
+Casper,2014,United States,Retail,340000000.0,19.644456178515657,Acquired,3.0,Corporate/Other,5.0,,11/04/2024,02/07/2020,1
+Flatiron Health,2012,United States,HealthTech,314000000.0,19.56490354705724,Acquired,3.0,VC,4.0,1900000000,02/15/2018,,1
+AllTrails,2010,United States,Consumer,151000000.0,18.832790401401716,Acquired,3.0,Corporate/Other,11.0,75000000,10/11/2018,,1
+Shipt,2014,United States,Food and Agriculture Tech,60100000.0,17.91152041614437,Acquired,3.0,Corporate/Other,3.0,550000000,12/13/2017,,1
+Instagram,2010,United States,Consumer,57000000.0,17.858561843342684,Acquired,3.0,VC,2.0,1000000000,04/09/2012,,1
+Castlight,2008,United States,Enterprise Applications,181000000.0,19.01400759475496,Acquired,3.0,Corporate/Other,4.0,,01/05/2022,03/14/2014,1
+Kaia Health,2016,United States,Enterprise Applications,125000000.0,18.643824303266577,Acquired,3.0,VC,5.0,285000000,01/29/2026,,1
+Ring Labs,2012,United States,High Tech,208000000.0,19.153048642473284,Acquired,3.0,VC,5.0,1170000000,02/27/2018,,1
+Duo,2010,United States,Enterprise Infrastructure,120000000.0,18.603002309079653,Acquired,3.0,Corporate/Other,7.0,2350000000,08/02/2018,,1
+Wiz,2020,United States,Enterprise Infrastructure,1900000000.0,21.365119723645122,Acquired,3.0,Corporate/Other,4.0,32000000000,03/18/2025,,1
+Blink,2009,United States,High Tech,25000000.0,17.034386422832473,Acquired,3.0,VC,8.0,90000000,12/21/2017,,1
+Adore Me,2011,United States,Consumer,11500000.0,16.257857680289998,Acquired,3.0,VC,2.0,400000000,11/01/2022,,1
+Pivotal Software,2013,United States,Enterprise Applications,1700000000.0,21.253894088596816,Acquired,3.0,VC,3.0,2700000000,08/22/2019,04/20/2018,1
+Toppr,2013,India,EdTech,116000000.0,18.569100757691327,Acquired,3.0,Corporate/Other,8.0,150M,07/25/2021,,1
+Wingify,2009,India,Enterprise Infrastructure,150000000.0,18.826145858727198,Acquired,3.0,VC,17.0,200M,01/23/2025,,1
+Pocket Aces,2013,India,Other,25500000.0,17.05418904934434,Acquired,3.0,VC,10.0,20.9M,09/28/2023,,1
+Asirvad Microfinance,2009,India,Other,1750000.0,14.375126917328105,Acquired,3.0,VC,12.0,782K,10/30/2014,,1
+AbhiBus,2008,India,Consumer,12900000.0,16.372737946851277,Acquired,3.0,Corporate/Other,7.0,23.1M,08/05/2021,,1
+Oliva Clinics,2009,India,HealthTech,14700000.0,16.503358119776173,Acquired,3.0,Corporate/Other,12.0,65M,03/13/2023,,1
+Ecom Express,2012,India,Consumer,324000000.0,19.596254076843024,Acquired,3.0,Corporate/Other,12.0,165M,04/05/2025,,1
+Imagicaa,2013,India,Other,31900000.0,17.278116599103036,Acquired,3.0,Corporate/Other,12.0,,06/24/2022,04/06/2015,1
+Wellbeing Nutrition,2019,India,Other,25600000.0,17.05810294851229,Acquired,3.0,VC,7.0,175M,02/12/2026,,1
+Kirana Club,2021,India,Consumer,2000000.0,14.508658238524095,Acquired,3.0,Corporate/Other,2.0,21.2M,06/12/2026,,1
+Brex,2017,United States,FinTech,1200000000.0,20.9055873945737,Acquired,3.0,Corporate/Other,8.0,2560000000,01/22/2026,,1
+Anneng,2010,China,Other,620000000.0,20.245230037616313,Acquired,3.0,VC,15.0,,"Feb 12, 2021","Nov 11, 2021",1
+Neat,2015,China,FinTech,20000000.0,16.811242881518265,Acquired,3.0,Corporate/Other,6.0,,"Aug 19, 2020",-,1
+Setu,2018,India,FinTech,18500000.0,16.733281344102608,Acquired,3.0,Corporate/Other,2.0,75M,06/23/2022,,1
+Ezetap,2011,India,Retail,66400000.0,18.011207629506902,Acquired,3.0,VC,10.0,200M,08/16/2022,,1
+Addverb,2016,India,High Tech,66900000.0,18.01870954004614,Acquired,3.0,VC,7.0,132M,01/18/2022,,1
+Depop,2011,United Kingdom,Consumer,100000000.0,18.420680753952364,Acquired,3.0,VC,8.0,1200000000,02/19/2026,,1
+FuboTV,2015,United States,Other,151000000.0,18.832790401401716,Acquired,3.0,VC,6.0,,10/29/2025,09/30/2019,1
+WeWork,2010,United States,Other,12800000000.0,23.272711007950107,Acquired,3.0,Corporate/Other,14.0,,02/16/2024,10/22/2020,1
+Maia Active,2016,China,Other,21700000.0,16.892822864593636,Acquired,3.0,VC,7.0,,"Dec 06, 2021",-,1
+Rover,2011,United States,Consumer,409000000.0,19.829225716452065,Acquired,3.0,VC,7.0,,11/29/2023,08/02/2021,1
+Scopely,2011,United States,Other,1020000000.0,20.743068465222983,Acquired,3.0,VC,9.0,4900000000,04/05/2023,,1
+Nest,2010,United States,High Tech,80000000.0,18.197537205138154,Acquired,3.0,Corporate/Other,3.0,3200000000,01/13/2014,,1
+Limeroad,2012,India,Consumer,51900000.0,17.76482936740394,Acquired,3.0,Corporate/Other,8.0,4.26M,10/17/2022,,1
+IIMjobs,2008,India,Enterprise Applications,2180000.0,14.594835893480763,Acquired,3.0,Corporate/Other,8.0,11.6M,05/27/2019,,1
+Embibe Education,2012,India,EdTech,11700000.0,16.275099485238066,Acquired,3.0,VC,5.0,180M,04/09/2018,,1
+Vistaar Finance,2010,India,Other,215000000.0,19.186148590743098,Acquired,3.0,Corporate/Other,15.0,250M,10/08/2022,,1
+WhatsApp,2009,United States,Consumer,58200000.0,17.879395929883795,Acquired,3.0,VC,4.0,22000000000,02/19/2014,,1
+Azure Power,2008,India,Energy Tech,174000000.0,18.974565862925928,Acquired,3.0,Corporate/Other,13.0,,03/09/2020,10/14/2016,1
+Simplilearn,2010,India,EdTech,80900000.0,18.20872439438966,Acquired,3.0,Corporate/Other,12.0,250M,07/19/2021,,1
+PKFARE,2014,China,Consumer,2590000.0,14.767168819776032,Acquired,3.0,VC,10.0,,"Apr 16, 2018",-,1
+Pico,2015,China,High Tech,67200000.0,18.02318382037433,Acquired,3.0,VC,6.0,,"Mar 02, 2021",-,1
+Sharecare,2010,United States,HealthTech,64000000.0,17.974393656948944,Acquired,3.0,Corporate/Other,9.0,518000000,06/21/2024,,1
+Punchh,2010,United States,Enterprise Applications,73100000.0,18.1073389383999,Acquired,3.0,Corporate/Other,9.0,500000000,04/08/2021,,1
+Luckin Coffee,2017,China,Other,550000000.0,20.125428838008972,Acquired,3.0,VC,4.0,,01/25/2022,05/17/2019,1
+Hebei Senlang Biotechnology,2017,China,Life Sciences,29600000.0,17.20328495307807,Acquired,3.0,Corporate/Other,4.0,,"May 18, 2022",-,1
+EaseMob,2014,China,Enterprise Infrastructure,36200000.0,17.404569704420307,Acquired,3.0,VC,7.0,,"Jul 05, 2018",-,1
+Missfresh,2014,China,Food and Agriculture Tech,1700000000.0,21.253894088596816,Acquired,3.0,Corporate/Other,8.0,,"Jul 15, 2022","Jun 25, 2021",1
+Auth0,2013,United States,Enterprise Applications,333000000.0,19.62365305094772,Acquired,3.0,VC,7.0,6500000000,03/03/2021,,1
+desty,2020,China,Retail,8200000.0,15.919644834185693,Acquired,3.0,VC,5.0,,"Jan 24, 2023",-,1
+Deliveroo,2013,United Kingdom,Food and Agriculture Tech,2950000000.0,21.80507100763712,Acquired,3.0,VC,8.0,3860000000,05/06/2025,,1
+CleanMax,2011,India,Energy Tech,265000000.0,19.39524038772408,Public,3.0,Corporate/Other,13.0,360000000,06/01/2023,03/02/2026,1
+Jaja,2016,United Kingdom,FinTech,60800000.0,17.923100363383764,Acquired,3.0,Corporate/Other,6.0,164000000,11/03/2021,,1
+WhiteHat Jr,2018,India,EdTech,11300000.0,16.24031337217814,Acquired,3.0,Corporate/Other,1.0,300M,08/05/2020,,1
+Upwards,2017,India,FinTech,5500000.0,15.520258832020865,Acquired,3.0,VC,1.0,12.1M,02/08/2023,,1
+LF Logistics,2013,China,Other,300000000.0,19.519293035953808,Acquired,3.0,Corporate/Other,8.0,3.6B,"Jul 01, 2019",-,1
+Pickrr Services,2015,India,Consumer,16400000.0,16.612791953770035,Acquired,3.0,VC,6.0,200M,06/15/2022,,1
+Mobileware Tech,2010,India,FinTech,5270000.0,15.477541110270847,Acquired,3.0,Corporate/Other,15.0,4.75M,12/22/2020,,1
+Poshmark,2011,United States,Retail,203000000.0,19.12871654193217,Acquired,3.0,VC,6.0,,10/03/2022,01/14/2021,1
+Mettl,2010,India,EdTech,5190000.0,15.46224444782028,Acquired,3.0,VC,5.0,40.4M,10/08/2018,,1
+BTCC,2011,China,FinTech,5000000.0,15.424948670398354,Acquired,3.0,VC,7.0,,"May 31, 2017",-,1
+Douyu,2014,China,Other,958000000.0,20.680358336978976,Acquired,3.0,VC,6.0,,"Mar 08, 2018","Jul 17, 2019",1
+Kanzhun,2008,China,Enterprise Applications,10000000.0,16.118095750958314,Acquired,3.0,VC,14.0,,"Jul 10, 2020",-,1
+Omnistream,2012,China,Enterprise Applications,8750000.0,15.984564372619506,Acquired,3.0,VC,4.0,,"Jun 07, 2022",-,1
+Visualead,2011,China,Enterprise Applications,7350000.0,15.810211007243431,Acquired,3.0,VC,6.0,,"Jan 19, 2015",-,1
+TribePlay,2008,China,Other,750000.0,13.527829818844937,Acquired,3.0,VC,10.0,,"Dec 01, 2012",-,1
+HomeFirst Finance,2010,India,FinTech,210000000.0,19.162618093443648,Public,3.0,Corporate/Other,15.0,100000000,02/27/2017,02/03/2021,1
+TotallyAwesome,2015,China,Enterprise Applications,14900000.0,16.51687183802978,Acquired,3.0,VC,9.0,,"Aug 17, 2022",-,1
+Chaitin,2014,China,Enterprise Infrastructure,15100000.0,16.530205368010318,Acquired,3.0,Corporate/Other,5.0,,Jun 2018,-,1
+Pluto TV,2013,United States,Other,51800000.0,17.76290072653473,Acquired,3.0,Corporate/Other,4.0,340000000,01/22/2019,,1
+Ufoto,2014,China,Consumer,1530000.0,14.240778946963175,Acquired,3.0,VC,7.0,,"Mar 09, 2016",-,1
+Mico,2015,China,Consumer,30000000.0,17.216707972959764,Acquired,3.0,Corporate/Other,5.0,,"Jul 06, 2020",-,1
+Lynk,2013,China,Other,35000000.0,17.370858648025116,Acquired,3.0,VC,9.0,,"Sep 01, 2021",-,1
+Delicious without waiting,2013,China,Enterprise Applications,162000000.0,18.903106899369497,Acquired,3.0,Corporate/Other,8.0,,"May 11, 2018",-,1
+Xiaolu Yiguan,2015,China,HealthTech,65300000.0,17.994502609560595,Acquired,3.0,VC,6.0,,"Jun 25, 2019",-,1
+Cosco Shipping,2015,China,Other,1710000.0,14.352004513273993,Acquired,3.0,Corporate/Other,0.0,76.3M,Oct 2022,-,1
+Teambition,2011,China,Enterprise Applications,17400000.0,16.67198082165602,Acquired,3.0,VC,8.0,,"Aug 19, 2016",-,1
+Yixin Group,2013,China,FinTech,580000000.0,20.178538663228878,Acquired,3.0,VC,6.0,,"May 17, 2018",-,1
+BVNK,2016,United Kingdom,FinTech,93200000.0,18.350258290385433,Acquired,3.0,Corporate/Other,9.0,1800000000,03/17/2026,,1
+GeoPura,2019,United Kingdom,Energy Tech,125000000.0,18.643824303266577,Acquired,3.0,VC,5.0,364000000,06/23/2026,,1
+Zepp Labs,2011,United States,High Tech,20000000.0,16.811242881518265,Acquired,3.0,VC,3.0,,07/26/2018,02/08/2018,1
+NestAway,2015,India,Consumer,116000000.0,18.569100757691327,Acquired,3.0,VC,9.0,11M,06/02/2023,,1
+Unacademy,2015,India,EdTech,880000000.0,20.59543246657289,Acquired,3.0,Corporate/Other,6.0,216M,03/15/2026,,1
+Blinkit,2013,India,Food and Agriculture Tech,757000000.0,20.444873812722726,Acquired,3.0,VC,9.0,568M,06/24/2022,,1
+Oxford Ionics,2019,United Kingdom,High Tech,48400000.0,17.695010392348017,Acquired,3.0,Corporate/Other,4.0,1080000000,06/09/2025,,1
+PhonePe,2015,India,FinTech,1710000000.0,21.259759208045775,Acquired,3.0,Corporate/Other,8.0,20M,06/01/2015,,1
+Tata 1mg,2015,India,HealthTech,231000000.0,19.25792827281507,Acquired,3.0,VC,7.0,230M,05/14/2021,,1
+Bewakoof,2011,India,Consumer,39500000.0,17.491811255187805,Acquired,3.0,Corporate/Other,10.0,24.5M,11/28/2022,,1
+Bigbasket,2011,India,Food and Agriculture Tech,943000000.0,20.664576841658178,Acquired,3.0,Corporate/Other,14.0,1.31B,01/20/2021,,1
+ALL.SPACE,2013,United Kingdom,Other,202000000.0,19.123778260315973,Acquired,3.0,Corporate/Other,12.0,300000000,04/30/2026,,1
+Lyst,2010,United Kingdom,Consumer,206000000.0,19.143386731608224,Acquired,3.0,Corporate/Other,11.0,154000000,04/09/2025,,1
+OVO Energy,2009,United Kingdom,Energy Tech,258000000.0,19.36847014676186,Acquired,3.0,Corporate/Other,11.0,,05/11/2026,,1
+ScottishPower,2013,United Kingdom,Energy Tech,25200000.0,17.04235459216419,Acquired,3.0,Corporate/Other,9.0,,08/07/2010,,1
+Lightsource BP,2010,United Kingdom,Energy Tech,418000000.0,19.850991992881376,Acquired,3.0,VC,14.0,322000000,11/30/2023,,1
+AccessPay,2012,United Kingdom,FinTech,44400000.0,17.608750049924975,Acquired,3.0,Corporate/Other,12.0,,03/31/2026,,1
+Love Holidays,2011,United Kingdom,Consumer,184000000.0,19.030446321008043,Acquired,3.0,VC,10.0,,05/29/2018,,1
+Hayfin,2013,United Kingdom,Other,6200000000.0,22.547815129158746,Acquired,3.0,Corporate/Other,4.0,,01/31/2017,,1
+OpenGamma,2009,United Kingdom,FinTech,74900000.0,18.131664461838582,Acquired,3.0,Corporate/Other,13.0,,12/17/2025,,1
+Cytora,2012,United Kingdom,FinTech,41500000.0,17.541204009297314,Acquired,3.0,VC,7.0,,09/09/2025,,1
+August,2012,United States,High Tech,73100000.0,18.1073389383999,Acquired,3.0,Corporate/Other,5.0,,12/01/2022,,1
+EdgeConneX,2009,United States,Enterprise Infrastructure,62000000.0,17.9426449591384,Acquired,3.0,VC,15.0,,08/19/2020,,1
+Tradesy,2012,United States,Consumer,147000000.0,18.80594315154573,Acquired,3.0,Corporate/Other,9.0,,03/15/2022,,1
+Aira,2014,United States,HealthTech,192000000.0,19.07300593520039,Acquired,3.0,VC,10.0,,02/14/2020,,1
+Moonbug Entertainment,2018,United States,Other,265000000.0,19.39524038772408,Acquired,3.0,Corporate/Other,2.0,,11/04/2021,,1
+TodayTix,2013,United States,Other,94600000.0,18.36516804459293,Acquired,3.0,VC,6.0,,10/20/2025,,1
+Biren Technology,2019,China,Other,904000000.0,20.622339919462647,Public,3.0,VC,6.0,,,01/02/2026,1
+Prenetics,2009,China,Life Sciences,67600000.0,18.029118555806093,Public,3.0,Corporate/Other,16.0,,,09/14/2021,1
+PATEO,2009,China,Other,639000000.0,20.275415013906755,Public,3.0,VC,15.0,,,09/30/2025,1
+Ehang,2014,China,Other,52000000.0,17.76675429577647,Public,3.0,VC,10.0,,,12/13/2019,1
+36Kr,2010,China,Other,144000000.0,18.78532386448472,Public,3.0,VC,8.0,,,11/08/2019,1
+Tikona,2008,India,Consumer,392000000.0,19.786772400305757,Acquired,3.0,Corporate/Other,17.0,79500000,11/04/2024,,1
+Runna,2020,United Kingdom,HealthTech,10300000.0,16.14765455028724,Acquired,3.0,Corporate/Other,3.0,,04/17/2025,,1
+Koa Health,2016,United Kingdom,HealthTech,36000000.0,17.399029524198163,Acquired,3.0,Corporate/Other,4.0,,06/23/2026,,1
+SalesLoft,2011,United States,Enterprise Applications,246000000.0,19.320842097961677,Acquired,3.0,Corporate/Other,11.0,,12/22/2021,,1
+Fyle,2016,United States,FinTech,15400000.0,16.54987813231892,Acquired,3.0,Corporate/Other,6.0,,08/04/2025,,1
+Gett,2010,United Kingdom,Consumer,1020000000.0,20.743068465222983,Acquired,3.0,VC,11.0,,04/25/2026,,1
+Step,2014,United States,FinTech,176000000.0,18.985994558684244,Acquired,3.0,VC,8.0,,02/09/2026,,1
+Guideline,2015,United States,FinTech,344000000.0,19.65615221824465,Acquired,3.0,Corporate/Other,6.0,,08/27/2025,,1
+Pinduoduo,2015,China,Food and Agriculture Tech,3220000000.0,21.892647196813286,Public,3.0,Corporate/Other,5.0,,,07/26/2018,1
+Popmart,2010,China,Retail,100000000.0,18.420680753952364,Public,3.0,VC,10.0,,,12/11/2020,1
+HashKey,2018,China,FinTech,130000000.0,18.683045016112164,Public,3.0,VC,7.0,,,12/17/2025,1
+FWD,2013,China,FinTech,1820000000.0,21.322102338584564,Public,3.0,Corporate/Other,9.0,,,07/07/2025,1
+Insta360,2014,China,Retail,39000000.0,17.479072229734946,Public,3.0,VC,6.0,,,06/11/2025,1
+Zhihu,2010,China,Consumer,919000000.0,20.6387966814081,Public,3.0,Corporate/Other,9.0,,,03/26/2021,1
+Housing,2012,India,Consumer,146000000.0,18.799117186521926,Acquired,3.0,Corporate/Other,4.0,,07/16/2026,,1
+Innovist,2018,India,Retail,19200000.0,16.770420889081343,Acquired,3.0,Corporate/Other,7.0,,06/18/2026,,1
+Mobvoi,2012,China,Retail,255000000.0,19.35677410704427,Public,3.0,Corporate/Other,5.0,,,04/24/2024,1
+NIO,2014,China,Energy Tech,1100000000.0,20.818576017659826,Public,3.0,Corporate/Other,10.0,,,09/12/2018,1
+UBTECH,2012,China,High Tech,1340000000.0,21.0159354516555,Public,3.0,Corporate/Other,13.0,,,12/29/2023,1
+UISEE,2016,China,Other,154000000.0,18.85246316687141,Public,3.0,VC,7.0,,,05/20/2026,1
+MOONTON,2014,China,Other,,,Acquired,3.0,VC,12.0,6B,,-,1
+Luno,2013,United Kingdom,FinTech,13000000.0,16.380459992348886,Acquired,3.0,Corporate/Other,4.0,,09/09/2020,,1
+Alebund,2018,China,Life Sciences,114000000.0,18.5517090151307,Public,3.0,VC,3.0,,,06/29/2026,1
+Extreme Vision,2014,China,High Tech,79100000.0,18.186223445380108,Public,3.0,VC,8.0,,,03/30/2026,1
+17Zuoye,2011,China,EdTech,585000000.0,20.187122406905534,Public,3.0,VC,7.0,,,12/04/2020,1
+WeRide,2017,China,Other,1090000000.0,20.809443534104894,Public,3.0,Corporate/Other,8.0,,,10/25/2024,1
+Shanghai Henlius Biotech,2010,China,Life Sciences,347000000.0,19.664835340792976,Public,3.0,Corporate/Other,8.0,,,09/25/2019,1
+Adagene,2012,China,Life Sciences,155000000.0,18.858935681335133,Public,3.0,Corporate/Other,13.0,,,02/09/2021,1
+Monese,2013,United Kingdom,FinTech,269000000.0,19.410221941283584,Acquired,3.0,VC,11.0,,10/10/2024,,1
+DAS Solar,2018,China,Energy Tech,,,Acquired,3.0,Corporate/Other,8.0,,"Jul 28, 2023",-,1
+data.ai,2010,United States,Enterprise Applications,157000000.0,18.871756369682007,Acquired,3.0,VC,6.0,,03/18/2024,,1
+ModMed,2010,United States,HealthTech,329000000.0,19.611568311769158,Acquired,3.0,Corporate/Other,7.0,,03/03/2025,,1
+Hinge,2012,United States,Consumer,26800000.0,17.103912482794517,Acquired,3.0,VC,2.0,,06/20/2018,,1
+Sinopharm,2009,China,Life Sciences,,,Acquired,3.0,VC,13.0,,"Dec 04, 2015","Sep 23, 2009",1
+Innovent Bio,2011,China,Life Sciences,535000000.0,20.09777730672944,Public,3.0,VC,11.0,,,11/02/2018,1
+Qudian,2014,China,FinTech,929000000.0,20.64961929785454,Public,3.0,VC,5.0,,,10/18/2017,1
+Babylon,2013,United Kingdom,HealthTech,735000000.0,20.415381058537655,Public,3.0,Corporate/Other,9.0,,,10/22/2021,1
+Funding Circle,2010,United Kingdom,Other,373000000.0,19.737088980289055,Public,3.0,VC,9.0,,,09/28/2018,1
+Akeso,2012,China,Life Sciences,195000000.0,19.088510121656228,Public,3.0,Corporate/Other,12.0,,,04/24/2020,1
+Jianke,2009,China,HealthTech,280000000.0,19.450300164704952,Public,3.0,Corporate/Other,17.0,,,07/09/2024,1
+Amplus Solar,2008,India,Energy Tech,157000000.0,18.871756369682007,Acquired,3.0,Corporate/Other,16.0,391000000,04/15/2019,,1
+Dext,2010,United Kingdom,FinTech,144000000.0,18.78532386448472,Acquired,3.0,Corporate/Other,10.0,,04/12/2021,,1
+SuperAwesome,2013,United Kingdom,Enterprise Applications,58000000.0,17.87595358575207,Acquired,3.0,Corporate/Other,7.0,,09/25/2020,,1
+Elex,2008,China,Other,3000000.0,14.914123179965662,Acquired,3.0,Unknown,6.0,434M,,-,1
+Soyoung,2013,China,HealthTech,229000000.0,19.249232565885325,Public,3.0,Corporate/Other,5.0,,,05/03/2019,1
+Unisound,2012,China,High Tech,302000000.0,19.525937578650403,Public,3.0,Corporate/Other,9.0,,,06/30/2025,1
+Momo,2011,China,Consumer,247000000.0,19.324898898640836,Public,3.0,VC,7.0,,,12/10/2014,1
+RoboSense,2014,China,Other,45000000.0,17.622173069956816,Public,3.0,VC,8.0,,,01/05/2024,1
+Lianyirong Digital Technology Group,2016,China,FinTech,265000000.0,19.39524038772408,Public,3.0,VC,4.0,,,04/09/2021,1
+GitHub,2008,United States,Enterprise Infrastructure,354000000.0,19.68480747392291,Acquired,3.0,VC,11.0,,06/03/2018,,1
+Lineage,2012,United States,Other,6700000000.0,22.625373363492585,Acquired,3.0,VC,10.0,,12/15/2025,07/25/2024,1
+Aligned,2013,United States,Enterprise Infrastructure,5060000000.0,22.344632320443413,Acquired,3.0,Corporate/Other,13.0,40000000000,10/15/2025,,1
+Vantage Data Center Services,2010,United States,Enterprise Infrastructure,17300000000.0,23.573972338507946,Acquired,3.0,Corporate/Other,16.0,1000000000,01/26/2017,,1
+RELX,2017,China,Other,188000000.0,19.05195252611337,Public,3.0,VC,8.0,,,01/22/2021,1
+Magic Leap,2011,United States,Consumer,3480000000.0,21.97029813102015,Acquired,3.0,VC,13.0,450000000,12/28/2022,,1
+POPxo,2013,India,Consumer,11800000.0,16.283610174181653,Acquired,3.0,VC,5.0,,08/07/2020,,1
+Innoven Capital,2008,China,Other,,,Acquired,3.0,VC,7.0,48M,,-,1
+Axera,2019,China,Other,262000000.0,19.383855065542164,Public,3.0,Corporate/Other,6.0,,,02/10/2026,1
+DeepGlint,2013,China,High Tech,5000000.0,15.424948670398354,Public,3.0,VC,6.0,,,03/17/2022,1
+Wise,2011,United Kingdom,FinTech,1030000000.0,20.752824640158828,Public,3.0,VC,10.0,,,07/09/2021,1
+Kunlun,2008,China,Other,8120000.0,15.909840835290563,Public,3.0,VC,8.0,,,01/23/2015,1
+J&T Jitu Express,2015,China,Other,4750000000.0,22.28141045520349,Public,3.0,VC,6.0,,,10/27/2023,1
+Tmall,2008,China,Retail,,,Acquired,3.0,VC,9.0,4.5M,,-,1
+PensionBee,2014,United Kingdom,Other,70700000.0,18.073956145011074,Public,3.0,VC,6.0,,,04/21/2021,1
+Zoopla,2008,United Kingdom,Consumer,10700000.0,16.185754392890075,Public,3.0,Corporate/Other,2.0,,,06/18/2014,1
+Stream,2018,United Kingdom,FinTech,228000000.0,19.24485619130468,Acquired,3.0,Corporate/Other,8.0,,02/09/2023,,1
+Leap Green Energy,2009,India,Energy Tech,308000000.0,19.545610344184603,Acquired,3.0,Corporate/Other,8.0,550000000,07/22/2024,,1
+Harry's,2012,United States,Retail,791000000.0,20.488808526996152,Acquired,3.0,Corporate/Other,10.0,,05/09/2019,,1
+iClick,2009,China,Enterprise Applications,80000000.0,18.197537205138154,Public,3.0,Corporate/Other,12.0,,,12/22/2017,1
+MicroPort CardioFlow Medtech Corporation,2015,China,Life Sciences,132000000.0,18.6983124881264,Public,3.0,VC,5.0,,,02/04/2021,1
+Canaan,2013,China,FinTech,43700000.0,17.592858682949114,Public,3.0,Corporate/Other,12.0,,,11/21/2019,1
+Muxi Integrated Circuit,2020,China,Other,304000000.0,19.53253826265997,Public,3.0,Corporate/Other,2.0,,,12/17/2025,1
+PINTEC,2013,China,FinTech,113000000.0,18.542898385526172,Public,3.0,Corporate/Other,10.0,,,10/25/2018,1
+Peijia Medical Technologies,2012,China,Life Sciences,110000000.0,18.5159909328476,Public,3.0,Corporate/Other,7.0,,,05/15/2020,1
+Yeahmobi,2011,China,Enterprise Applications,140000000.0,18.757152987716434,Public,3.0,VC,5.0,,,08/19/2022,1
+Shields Health Solutions,2012,United States,HealthTech,3500000000.0,21.976028805727495,Acquired,3.0,Corporate/Other,13.0,,09/22/2021,,1
+Gaana,2010,India,Consumer,206000000.0,19.143386731608224,Acquired,3.0,Corporate/Other,11.0,29800,08/10/2024,,1
+NephroPlus,2009,India,Other,205000000.0,19.138520541980732,Public,3.0,Corporate/Other,15.0,,,12/17/2025,1
+Pattern Com,2009,United Kingdom,Retail,277000000.0,19.43952806776172,Public,3.0,Corporate/Other,12.0,,,09/19/2025,1
+Cazoo,2018,United Kingdom,Consumer,563000000.0,20.148790187880163,Public,3.0,Corporate/Other,4.0,,,12/18/2020,1
+ZestMoney,2015,India,FinTech,151000000.0,18.832790401401716,Acquired,3.0,VC,8.0,,01/17/2024,,1
+NODWIN Gaming,2015,India,Other,66200000.0,18.008191036012978,Acquired,3.0,Corporate/Other,10.0,,01/23/2018,,1
+ZhongAn Insurance,2013,China,FinTech,942000000.0,20.663515833602208,Public,3.0,Corporate/Other,2.0,,,09/29/2017,1
+Getaround,2011,United States,Consumer,736000000.0,20.416740678051845,Acquired,3.0,VC,13.0,,05/24/2022,,1
+Superhuman,2014,United States,Consumer,118000000.0,18.586195190904515,Acquired,3.0,Corporate/Other,7.0,,07/01/2025,,1
+Delta Capita,2010,United Kingdom,Other,90200000.0,18.317539996119326,Acquired,3.0,Corporate/Other,13.0,,04/17/2025,,1
+Blippar,2011,United Kingdom,High Tech,141000000.0,18.76427045543464,Acquired,3.0,VC,10.0,,01/23/2019,,1
+Profectus Capital,2017,India,FinTech,200000000.0,19.11382792951231,Acquired,3.0,Corporate/Other,7.0,163000000,06/17/2025,,1
+MediBuddy,2013,India,Other,199000000.0,19.108815387713893,Acquired,3.0,VC,13.0,,06/04/2020,,1
+Vini Cosmetics,2009,India,Retail,197000000.0,19.098714291778403,Acquired,3.0,Corporate/Other,8.0,625000000,06/20/2021,,1
+BookMyForex,2011,India,FinTech,5590000.0,15.536490024022143,Acquired,3.0,VC,9.0,,04/05/2022,,1
+Cytecare,2014,India,HealthTech,78500000.0,18.17860919549149,Acquired,3.0,Corporate/Other,8.0,,11/05/2025,,1
+Freight Tiger,2014,India,Consumer,57700000.0,17.87076774880935,Acquired,3.0,Corporate/Other,11.0,,05/15/2026,,1
+Ayana,2017,India,Energy Tech,720000000.0,20.394761771363264,Acquired,3.0,Corporate/Other,7.0,719000000,02/12/2025,,1
+Convene,2009,United States,Enterprise Applications,266000000.0,19.39900687050537,Acquired,3.0,Corporate/Other,17.0,,04/12/2022,,1
+Coda,2014,United States,Enterprise Applications,240000000.0,19.29614948547293,Acquired,3.0,Corporate/Other,7.0,,12/19/2024,,1
+Particle,2011,United States,Enterprise Infrastructure,135000000.0,18.72078534381011,Acquired,3.0,VC,14.0,,01/27/2026,,1
+Zopper,2011,India,FinTech,125000000.0,18.643824303266577,Acquired,3.0,VC,13.0,,07/16/2018,,1
+GUVI,2014,India,EdTech,3790000.0,15.147876840910817,Acquired,3.0,VC,8.0,,09/29/2022,,1
+Mindgate,2008,India,FinTech,10200000.0,16.13789837629371,Acquired,3.0,Corporate/Other,17.0,,09/18/2025,,1
+BabyChakra,2014,India,Retail,4780000.0,15.379951313672638,Acquired,3.0,Angel,9.0,,08/16/2021,,1
+SastaSundar,2011,India,HealthTech,48200000.0,17.690869599767716,Acquired,3.0,Corporate/Other,8.0,,11/19/2021,,1
+SunSure,2015,India,Energy Tech,,,Acquired,3.0,VC,10.0,400M,12/08/2022,,1
+Wellthy Therapeutics,2015,India,HealthTech,8910000.0,16.002684911680433,Acquired,3.0,VC,8.0,,02/12/2024,,1
+Hitachi Payment Services,2008,India,Other,7270000.0,15.799266987061275,Acquired,3.0,VC,3.0,,11/26/2013,,1
+DiDi,2012,China,Consumer,20800000000.0,23.75821882370176,Public,3.0,VC,11.0,,,06/30/2021,1
+Kuaishou Technology,2011,China,Consumer,4790000000.0,22.289796248578003,Public,3.0,VC,8.0,,,02/05/2021,1
+NextBillion AI,2020,India,Consumer,34200000.0,17.3477362312726,Acquired,3.0,Corporate/Other,2.0,,09/30/2025,,1
+DailyRounds,2014,India,Consumer,1700000.0,14.346139397261565,Acquired,3.0,Corporate/Other,2.0,,04/22/2019,,1
+VideoVerse,2016,India,Enterprise Applications,105000000.0,18.46947091764561,Acquired,3.0,Angel,7.0,,09/09/2025,,1
+Internshala,2010,India,Enterprise Applications,6450000.0,15.679590843810702,Acquired,3.0,Corporate/Other,12.0,,02/26/2026,,1
+HyperPure,2015,India,Food and Agriculture Tech,1110000.0,13.919871474189012,Acquired,3.0,VC,2.0,,08/01/2018,,1
+TenderCuts,2016,India,Food and Agriculture Tech,38100000.0,17.455724866343648,Acquired,3.0,Corporate/Other,10.0,,09/02/2023,,1
+Kuvera,2016,India,FinTech,10100000.0,16.128046080821385,Acquired,3.0,VC,5.0,,02/06/2024,,1
+LetsTransport,2015,India,Consumer,92600000.0,18.343799710415542,Acquired,3.0,VC,9.0,,02/10/2026,,1
+Zai Lab,2013,China,Life Sciences,160000000.0,18.8906843794481,Public,3.0,Corporate/Other,4.0,,,09/20/2017,1
+Tiger Brokers,2014,China,FinTech,139000000.0,18.749984498289212,Public,3.0,VC,7.0,,,03/20/2019,1
+Yoga Bar,2014,India,Food and Agriculture Tech,23600000.0,16.97675731236872,Acquired,3.0,VC,11.0,,01/18/2023,,1
+Ai Palette,2018,India,Food and Agriculture Tech,12700000.0,16.357112630168974,Acquired,3.0,Corporate/Other,6.0,,03/11/2025,,1
+Brahma,2021,India,High Tech,6710000.0,15.71910965797915,Acquired,3.0,VC,2.0,,03/18/2026,,1
+Locus,2015,India,Consumer,82500000.0,18.228308863426122,Acquired,3.0,Corporate/Other,6.0,,10/07/2025,,1
+Albertsons,2015,United States,Retail,1750000000.0,21.282881625453264,Acquired,3.0,Corporate/Other,5.0,,10/14/2022,06/26/2020,1
+Keep,2014,China,Consumer,614000000.0,20.23550548774008,Public,3.0,Corporate/Other,7.0,,,07/12/2023,1
+LEAP,2013,India,Other,214000000.0,19.181486577659022,Acquired,3.0,VC,11.0,,08/02/2023,,1
+Steward,2008,United States,HealthTech,1250000000.0,20.94640938906062,Deadpooled,0.0,VC,16.0,,12/16/2018,,0
+GRAIL,2016,United States,HealthTech,2000000000.0,21.416413018006356,Public,3.0,Corporate/Other,10.0,,09/20/2020,06/25/2024,1
+IQiyi,2010,China,Other,2040000000.0,21.436215645292734,Public,3.0,Corporate/Other,12.0,,,03/29/2018,1
+Xiaopeng,2014,China,Energy Tech,2650000000.0,21.6978254773219,Public,3.0,VC,7.0,,,08/31/2020,1
+Geekplus,2015,China,Enterprise Applications,532000000.0,20.092154049185616,Public,3.0,VC,7.0,,,07/09/2025,1
+Beijing Che Lixing Information Technology,2015,China,Energy Tech,1580000000.0,21.1806906846182,Public,3.0,VC,6.0,,,08/03/2020,1
+Hesai Technology,2014,China,Other,599000000.0,20.210772157749172,Public,3.0,Corporate/Other,7.0,,,02/09/2023,1
+ShopClues,2011,India,Retail,250000000.0,19.33697147982652,Acquired,3.0,Corporate/Other,8.0,100000000,10/31/2019,,1
+FanDuel,2009,United States,Consumer,416000000.0,19.846195820629383,Acquired,3.0,VC,7.0,,12/02/2024,,1
+Triller,2015,United States,Consumer,400000000.0,19.806975107572256,Acquired,3.0,Corporate/Other,7.0,,09/01/2017,,1
+ClassPass,2013,United States,HealthTech,550000000.0,20.125428838008972,Acquired,3.0,Angel,7.0,,10/13/2021,,1
+SpotHero,2011,United States,Consumer,118000000.0,18.586195190904515,Acquired,3.0,Corporate/Other,8.0,,02/23/2026,,1
+axio,2013,India,Other,206000000.0,19.143386731608224,Acquired,3.0,VC,11.0,,09/04/2025,,1
+Niu,2014,China,Energy Tech,50000000.0,17.72753358339242,Public,3.0,VC,4.0,,,10/19/2018,1
+VillageMD,2013,United States,HealthTech,1220000000.0,20.92211669651125,Acquired,3.0,VC,7.0,5200000000,10/14/2021,,1
+NimbleRx,2015,United States,HealthTech,74700000.0,18.128990663489926,Acquired,3.0,VC,7.0,,05/26/2026,,1
+TaskRabbit,2008,United States,Consumer,37800000.0,17.44781968704484,Acquired,3.0,VC,4.0,,09/28/2017,,1
+BarkBox,2011,United States,Retail,83000000.0,18.234351177809064,Acquired,3.0,VC,5.0,,12/16/2020,,1
+Celsius,2017,United States,FinTech,956000000.0,20.6782684720617,Acquired,3.0,Corporate/Other,5.0,,05/25/2023,,1
+Roadie,2014,United States,Consumer,62000000.0,17.9426449591384,Acquired,3.0,VC,5.0,,09/10/2021,,1
+Continuum Wind Energy,2009,India,Energy Tech,218000000.0,19.20000562534052,Acquired,3.0,Corporate/Other,17.0,212000000,06/25/2012,,1
+Momenta,2016,China,Other,1420000000.0,21.073922709263805,Public,3.0,VC,5.0,,,07/08/2026,1
+SenseTime,2014,China,High Tech,2820000000.0,21.760002722251045,Public,3.0,VC,12.0,,,12/30/2021,1
+Beike,2017,China,Consumer,3620000000.0,22.009739863060332,Public,3.0,Corporate/Other,8.0,,,08/17/2020,1
+Jushuitan,2014,China,Enterprise Applications,225000000.0,19.23161096461314,Public,3.0,VC,6.0,,,10/21/2025,1
+SUNMI,2013,China,FinTech,61400000.0,17.932920409404016,Public,3.0,VC,6.0,,,04/29/2026,1
+NewBornTown,2009,China,Consumer,2000000.0,14.508658238524095,Public,3.0,VC,7.0,,,12/31/2019,1
+Baijiayun,2014,China,EdTech,49700000.0,17.721515511187583,Public,3.0,VC,7.0,,,12/23/2022,1
+Uxin,2011,China,Consumer,500000000.0,20.030118658386467,Public,3.0,VC,14.0,,,06/28/2018,1
+Meitu,2008,China,Consumer,525000000.0,20.078908822460658,Public,3.0,VC,17.0,,,12/15/2016,1
+VipShop,2008,China,Retail,120000000.0,18.603002309079653,Public,3.0,VC,11.0,,,03/23/2012,1
+Agora,2014,China,Enterprise Applications,55000000.0,17.822843761378564,Public,3.0,Corporate/Other,8.0,,,06/26/2020,1
+Kingsoft Cloud,2012,China,Enterprise Infrastructure,768000000.0,20.459300292414028,Public,3.0,VC,7.0,,,05/08/2020,1
+Xiaomi,2010,China,Retail,1450000000.0,21.09482939406855,Public,3.0,Corporate/Other,7.0,,,07/09/2018,1
+51Talk,2011,China,EdTech,90000000.0,18.31532023940565,Public,3.0,VC,8.0,,,06/10/2016,1
+Transcenta,2019,China,Life Sciences,205000000.0,19.138520541980732,Public,3.0,VC,1.0,,,09/29/2021,1
+Weibo,2009,China,Consumer,586000000.0,20.18883034924777,Public,3.0,VC,12.0,,,04/17/2014,1
+Zhipu,2021,China,High Tech,1400000000.0,21.05973807428191,Public,3.0,VC,5.0,,,01/08/2026,1
+Black Sesame Technologies,2016,China,High Tech,500000000.0,20.030118658386467,Public,3.0,Corporate/Other,6.0,,,08/08/2024,1
+MiningLamp,2014,China,Enterprise Applications,1000000000.0,20.72326583794641,Public,3.0,VC,6.0,,,11/03/2025,1
+Beijing Jiakesi drug development,2015,China,Life Sciences,55000000.0,17.822843761378564,Public,3.0,Corporate/Other,3.0,,,12/21/2020,1
+Horizon,2015,China,Other,3400000000.0,21.947041268862645,Public,3.0,Corporate/Other,7.0,,,10/24/2024,1
+Lufax,2011,China,FinTech,3040000000.0,21.83512335269349,Public,3.0,Corporate/Other,9.0,,,10/30/2020,1
+4Paradigm,2014,China,Enterprise Applications,1070000000.0,20.790924486354804,Public,3.0,VC,7.0,,,09/28/2023,1
+Graphcore Systems,2016,United Kingdom,Enterprise Infrastructure,742000000.0,20.424859802479364,Acquired,3.0,Corporate/Other,4.0,,07/12/2024,,1
+Graze,2008,United Kingdom,Food and Agriculture Tech,3300000.0,15.009433329466965,Acquired,3.0,VC,1.0,,12/01/2025,,1
+Wattbike,2008,United Kingdom,HealthTech,30500000.0,17.233237274364523,Acquired,3.0,Corporate/Other,15.0,,04/08/2025,,1
+Inflow,2020,United Kingdom,HealthTech,16700000.0,16.630919337267223,Acquired,3.0,VC,3.0,,03/24/2026,,1
+Venmo,2009,United States,FinTech,1300000.0,14.077875591662238,Acquired,3.0,Corporate/Other,3.0,,11/08/2021,,1
+Ravelin Technology,2014,United Kingdom,Other,37200000.0,17.431819346125096,Acquired,3.0,VC,6.0,,02/04/2025,,1
+ThinCats,2010,United Kingdom,FinTech,361000000.0,19.704388519067237,Acquired,3.0,Corporate/Other,15.0,,09/02/2025,,1
+Nutmeg,2011,United Kingdom,FinTech,180000000.0,19.00846741441004,Acquired,3.0,Corporate/Other,8.0,,06/17/2021,,1
+InstaVolt,2016,United Kingdom,Energy Tech,62600000.0,17.952275852044767,Acquired,3.0,VC,8.0,,02/22/2022,,1
+Digi.me Partners,2009,United Kingdom,HealthTech,18800000.0,16.749367480991666,Acquired,3.0,Corporate/Other,8.0,,10/17/2022,,1
+Protean,2008,United Kingdom,Energy Tech,186000000.0,19.04125723705382,Acquired,3.0,Corporate/Other,10.0,,03/09/2026,,1
+EnerMech,2008,United Kingdom,Other,141000000.0,18.76427045543464,Acquired,3.0,Corporate/Other,5.0,591000000,10/15/2018,,1
+Mindful Chef,2014,United Kingdom,Food and Agriculture Tech,11600000.0,16.266515742283485,Acquired,3.0,Corporate/Other,4.0,,11/09/2020,,1
+Captify,2011,United Kingdom,Other,17000000.0,16.648723960844016,Acquired,3.0,VC,10.0,,07/14/2021,,1
+Delio,2014,United Kingdom,FinTech,15500000.0,16.5563506464056,Acquired,3.0,VC,8.0,,02/26/2026,,1
+Black Swan Data,2011,United Kingdom,Enterprise Applications,26500000.0,17.0926553286923,Acquired,3.0,Corporate/Other,11.0,,06/04/2025,,1
+The Cambridge Satchel Company,2008,United Kingdom,Consumer,21000000.0,16.860033043306743,Acquired,3.0,VC,12.0,,08/10/2022,,1
+TerraPay,2014,United Kingdom,FinTech,100000000.0,18.420680753952364,Acquired,3.0,Corporate/Other,10.0,,03/03/2020,,1
+Oxa,2014,United Kingdom,Other,349000000.0,19.67058248303203,Acquired,3.0,Corporate/Other,12.0,,01/01/2021,,1
+BMLL,2014,United Kingdom,FinTech,71900000.0,18.09078683659948,Acquired,3.0,VC,10.0,,10/27/2025,,1
+Velocity Black,2014,United Kingdom,Consumer,64400000.0,17.98062420660253,Acquired,3.0,VC,8.0,,06/01/2023,,1
+Cloudsmith,2016,United Kingdom,Enterprise Infrastructure,133000000.0,18.705859693704824,Acquired,3.0,Corporate/Other,10.0,,07/16/2013,,1
+Habito,2015,United Kingdom,FinTech,92100000.0,18.3383855120833,Acquired,3.0,Corporate/Other,8.0,,12/16/2025,,1
+Archax,2018,United Kingdom,FinTech,40000000.0,17.50439003707821,Acquired,3.0,VC,7.0,,08/12/2022,,1
+Hyperoptic,2010,United Kingdom,Other,75500000.0,18.139643227464287,Acquired,3.0,Corporate/Other,14.0,,10/14/2019,,1
+Veeqo,2012,United Kingdom,Retail,11500000.0,16.257857680289998,Acquired,3.0,Corporate/Other,9.0,,03/07/2022,,1
+m3ter,2020,United Kingdom,Enterprise Applications,31500000.0,17.265498135541893,Acquired,3.0,VC,3.0,,06/10/2026,,1
+Featurespace,2008,United Kingdom,FinTech,111000000.0,18.525040768285617,Acquired,3.0,Corporate/Other,14.0,,09/26/2024,,1
+Zava,2011,United Kingdom,HealthTech,32000000.0,17.281246492014,Acquired,3.0,Corporate/Other,8.0,,06/03/2025,,1
+Recycleye,2019,United Kingdom,Other,23400000.0,16.96824662306297,Acquired,3.0,VC,5.0,,04/14/2026,,1
+Import.io,2012,United Kingdom,Enterprise Applications,38000000.0,17.453096744006448,Acquired,3.0,Corporate/Other,6.0,,10/14/2025,,1
+Seldon,2011,United Kingdom,Enterprise Infrastructure,39100000.0,17.48163305053104,Acquired,3.0,Corporate/Other,12.0,,06/27/2026,,1
+Peak,2014,United Kingdom,Other,209000000.0,19.157844814713773,Acquired,3.0,VC,7.0,,03/13/2025,,1
+PayRange,2013,United States,FinTech,85100000.0,18.259337605294483,Acquired,3.0,Corporate/Other,11.0,,02/28/2025,,1
+Alto,2015,United States,HealthTech,592000000.0,20.19901719453747,Acquired,3.0,Corporate/Other,7.0,,03/21/2025,,1
+FundsIndia,2008,India,FinTech,16600000.0,16.624913313567735,Acquired,3.0,VC,12.0,,08/22/2023,,1
+GoMechanic,2016,India,Other,62000000.0,17.9426449591384,Acquired,3.0,VC,7.0,,03/29/2023,,1
+FluidStack,2017,United Kingdom,High Tech,1880000000.0,21.354537614320183,Series A,2.0,Corporate/Other,9.0,,,,0
+Swiggy,2013,India,Consumer,3620000000.0,22.009739863060332,Public,3.0,Corporate/Other,8.0,,,11/13/2024,1
+ReNew,2011,India,Energy Tech,1640000000.0,21.217962079392276,Public,3.0,Corporate/Other,15.0,,,08/24/2021,1
+Charlotte Tilbury,2013,United Kingdom,Other,,,Acquired,3.0,Corporate/Other,4.0,,06/04/2020,,1
+FIA Formula E,2012,United Kingdom,Consumer,68800000.0,18.046714317438457,Acquired,3.0,VC,5.0,,06/13/2024,,1
+Groww,2016,India,FinTech,596000000.0,20.205751226707477,Public,3.0,Corporate/Other,9.0,,,11/12/2025,1
+Vastu Housing Finance,2015,India,FinTech,805000000.0,20.506352836625073,Acquired,3.0,Corporate/Other,9.0,,"Jan 6, 2015",,1
+Meesho,2015,India,Retail,1360000000.0,21.030750537429665,Public,3.0,Corporate/Other,10.0,,,12/10/2025,1
+Delhivery,2011,India,Other,1250000000.0,20.94640938906062,Public,3.0,Corporate/Other,8.0,,,05/24/2022,1
+Ola Electric,2017,India,Mobility,1000000000.0,20.72326583794641,Public,3.0,Corporate/Other,8.0,,,08/09/2024,1
+Lenskart,2008,India,Retail,981000000.0,20.704083018549007,Public,3.0,VC,15.0,,,11/10/2025,1
+Meituan,2010,China,Consumer,9860000000.0,23.011752005662377,Public,3.0,Corporate/Other,8.0,,,09/21/2018,1
+PETKIT,2013,China,Retail,85000000.0,18.258161826219297,Series D,5.0,Corporate/Other,8.0,,,,0
+Pimax,2014,China,Other,82700000.0,18.230730172085817,Series C,4.0,VC,11.0,,,,0
+Harbour BioMed,2016,China,Life Sciences,313000000.0,19.561713751699315,Public,3.0,VC,4.0,,,,1
+Dreame,2020,China,Retail,551000000.0,20.12724536893207,Series C,4.0,VC,1.0,,,,0
+Astrid & Miyu,2012,United Kingdom,Consumer,5100000.0,15.444751293772967,Series A,2.0,Corporate/Other,7.0,,,,0
+Adzuna,2011,United Kingdom,Enterprise Applications,283000.0,12.553205710188037,Seed,1.0,VC,12.0,,,,0
+Prolific,2014,United Kingdom,Enterprise Applications,33800000.0,17.335971390039045,Series A,2.0,Corporate/Other,9.0,,,,0
+Freshworks,2010,India,Enterprise Applications,400000000.0,19.806975107572256,Public,3.0,Corporate/Other,8.0,,,09/22/2021,1
+PB Fintech,2008,India,FinTech,443000000.0,19.909080330266747,Public,3.0,Corporate/Other,13.0,,,11/15/2021,1
+Ather Energy,2013,India,Mobility,502000000.0,20.034110679648034,Public,3.0,Corporate/Other,13.0,,,05/06/2025,1
+Digit Insurance,2016,India,FinTech,462000000.0,19.951075451210514,Public,3.0,VC,8.0,,,05/23/2024,1
+FirstCry,2010,India,Retail,513000000.0,20.055786405084362,Public,3.0,VC,11.0,,,08/13/2024,1
+Boomplay,2015,China,Consumer,20000000.0,16.811242881518265,Series A,2.0,VC,4.0,,,,0
+KICKSCREW,2008,China,Consumer,6000000.0,15.607270193858982,Series A,2.0,Corporate/Other,15.0,,,,0
+Artivila Therapeutics,2018,China,Life Sciences,22800000.0,16.942271137784317,Seed,1.0,Corporate/Other,3.0,,,,0
+Shenzhen Uxin Internet Technology,2012,China,Consumer,100000000.0,18.420680753952364,Series A,2.0,VC,3.0,,,,0
+OliveX,2017,China,HealthTech,2950000.0,14.897316067298997,Seed,1.0,Corporate/Other,6.0,,,,0
+Mercuryo,2018,United Kingdom,FinTech,10500000.0,16.166885910365842,Series A,2.0,Corporate/Other,3.0,,,,0
+Darwinex,2012,United Kingdom,FinTech,7700000.0,15.856731016694035,Series A,2.0,VC,9.0,,,,0
+BeeLine,2014,United Kingdom,High Tech,2780000.0,14.837961845378985,Seed,1.0,Corporate/Other,8.0,,,,0
+VelaVigo,2021,China,HealthTech,160000000.0,18.8906843794481,Seed,1.0,Corporate/Other,4.0,,,,0
+Kunlunxin,2019,China,Other,13900000.0,16.447399470043365,Series A,2.0,VC,6.0,,,,0
+Gongye Technology,2018,China,High Tech,30600000.0,17.236510599602347,Series A,2.0,Corporate/Other,4.0,,,,0
+Stardust,2017,China,High Tech,1560000.0,14.260197020251155,Series A,2.0,VC,1.0,,,,0
+Dyad,2012,China,EdTech,1400000.0,14.151983508870947,Seed,1.0,Corporate/Other,4.0,,,,0
+Raythink,2019,China,High Tech,30600000.0,17.236510599602347,Series A,2.0,VC,4.0,,,,0
+GetTransfer,2015,China,Consumer,8000000.0,15.894952224644102,Series A,2.0,Corporate/Other,4.0,,,,0
+Telai New Energy,2014,China,Energy Tech,194000000.0,19.083368722182243,Series A,2.0,VC,6.0,,,,0
+Clobotics,2016,China,High Tech,83900000.0,18.245136183356387,Series A,2.0,Corporate/Other,5.0,,,,0
+Energy Singularity,2021,China,Energy Tech,58000000.0,17.87595358575207,Seed,1.0,VC,2.0,,,,0
+Futurus,2015,China,High Tech,24800000.0,17.02635425145779,Series A,2.0,VC,4.0,,,,0
+PlatON,2018,China,FinTech,50000000.0,17.72753358339242,Series A,2.0,VC,2.0,,,,0
+Shanghai Tianyu Technology,2021,China,HealthTech,13800000.0,16.440179222591198,Series A,2.0,VC,5.0,,,,0
+Shanghai Sazhi Intelligent Technology,2017,China,High Tech,13900000.0,16.447399470043365,Series A,2.0,VC,8.0,,,,0
+SynSense,2017,China,Other,12700000.0,16.357112630168974,Series A,2.0,Corporate/Other,6.0,,,,0
+Xverse,2021,China,FinTech,9000000.0,16.012735246411598,Seed,1.0,VC,2.0,,,,0
+Hai Robotics,2016,China,Consumer,215000000.0,19.186148590743098,Series D,5.0,VC,6.0,,,,0
+ScanTrust,2014,China,Enterprise Applications,5530000.0,15.525698554330328,Series A,2.0,VC,8.0,,,,0
+WeLab,2013,China,FinTech,1750000000.0,21.282881625453264,Series D,5.0,Corporate/Other,13.0,,,,0
+Banuba,2016,China,High Tech,12000000.0,16.300417291085605,Series A,2.0,VC,2.0,,,,0
+Unitree,2016,China,High Tech,252000000.0,19.34493964944395,Series C,4.0,VC,9.0,,,,0
+Elegoo,2015,China,High Tech,70000000.0,18.064005814299346,Series B,3.0,VC,11.0,,,,0
+MGI,2016,China,Life Sciences,1000000000.0,20.72326583794641,Series B,3.0,VC,4.0,,,,0
+Yeelight,2012,China,Energy Tech,47100000.0,17.667783580218067,Series E,6.0,Corporate/Other,9.0,,,,0
+Applovin,2012,United States,Consumer,1720000000.0,21.265590128353168,Public,3.0,VC,6.0,,,04/15/2021,1
+Lime,2017,United States,Mobility,1710000000.0,21.259759208045775,Public,3.0,VC,5.0,,,07/01/2026,1
+Via,2012,United States,Mobility,1250000000.0,20.94640938906062,Public,3.0,Corporate/Other,11.0,,,09/12/2025,1
+Lacework,2015,United States,Enterprise Applications,1900000000.0,21.365119723645122,Acquired,3.0,VC,7.0,,06/10/2024,,1
+Yodo1,2011,China,Other,18000000.0,16.705882371415992,Series B,3.0,Corporate/Other,2.0,,,,0
+Kujiale,2011,China,Retail,300000000.0,19.519293035953808,Series E,6.0,Corporate/Other,8.0,,,,0
+Cider,2020,China,Other,140000000.0,18.757152987716434,Series B,3.0,Corporate/Other,1.0,,,,0
+The Sandbox,2018,China,FinTech,115000000.0,18.560442695023177,Series B,3.0,Corporate/Other,6.0,,,,0
+ByteDance,2012,China,Consumer,6110000000.0,22.533192610293582,Series E,6.0,Corporate/Other,7.0,,,,0
+Quibi,2018,United States,Consumer,1750000000.0,21.282881625453264,Acqui-Hired,3.0,Corporate/Other,2.0,,01/08/2021,,1
+FourPoint Energy,2013,United States,Energy Tech,1940000000.0,21.38595381053711,Acquired,3.0,Corporate/Other,9.0,,12/02/2020,,1
+Archer,2018,United States,Mobility,1930000000.0,21.38078584038134,Public,3.0,VC,7.0,,,12/18/2020,1
+Vertical Bridge,2014,United States,Enterprise Infrastructure,2230000000.0,21.525267422866868,Acquired,3.0,Corporate/Other,12.0,,08/10/2021,,1
+Home Credit,2012,India,Other,,,Acquired,3.0,Corporate/Other,8.0,66.4M,05/10/2024,,1
+XREAL,2017,China,High Tech,433000000.0,19.88624828827623,Series D,5.0,VC,9.0,,,,0
+Hex Trust,2018,China,FinTech,104000000.0,18.459901466721032,Series B,3.0,VC,7.0,,,,0
+Fervo Energy,2017,United States,Energy Tech,1120000000.0,20.83659452314627,Public,3.0,Corporate/Other,9.0,,,05/13/2026,1
+Eikon,2019,United States,HealthTech,1160000000.0,20.87168584292675,Public,3.0,Corporate/Other,6.0,,,02/05/2026,1
+Skydance,2010,United States,Consumer,1120000000.0,20.83659452314627,Acquired,3.0,VC,13.0,,07/24/2025,,1
+Pony.ai,2016,United States,Mobility,1190000000.0,20.897219144910185,Public,3.0,VC,8.0,,,11/27/2024,1
+Affirm,2012,United States,FinTech,1220000000.0,20.92211669651125,Public,3.0,VC,8.0,,,01/13/2021,1
+Lalamove,2013,China,Consumer,2280000000.0,21.547441280351357,Series F,7.0,VC,8.0,,,,0
+Plum,2016,United Kingdom,FinTech,75800000.0,18.143608863805213,Series B,3.0,Corporate/Other,9.0,,,,0
+Blockchain,2011,United Kingdom,FinTech,700000000.0,20.36659089443625,Series E,6.0,Corporate/Other,12.0,,,,0
+Starling Bank,2014,United Kingdom,FinTech,1010000000.0,20.733216168789678,Series D,5.0,Corporate/Other,8.0,,,,0
+Octopus Energy,2015,United Kingdom,Energy Tech,2800000000.0,21.752885254484713,Series G,8.0,Corporate/Other,10.0,,,,0
+Tide,2015,United Kingdom,FinTech,181000000.0,19.01400759475496,Series C,4.0,Corporate/Other,10.0,,,,0
+Atom bank,2014,United Kingdom,FinTech,852000000.0,20.5630970859673,Series F,7.0,Corporate/Other,9.0,,,,0
+Pristyn Care,2018,India,Other,187000000.0,19.046619180166456,Series E,6.0,VC,7.0,,,,0
+TextileGenesis,2018,China,Retail,,,Acquired,3.0,Unknown,4.0,15.9M,,-,1
+Faraday Future,2014,United States,Mobility,3210000000.0,21.88953677439986,Public,3.0,Corporate/Other,12.0,,,09/04/2020,1
+Chime,2012,United States,FinTech,3150000000.0,21.870668290101413,Public,3.0,Corporate/Other,9.0,,,06/12/2025,1
+Drug Farm,2015,China,Life Sciences,138000000.0,18.742764250367856,Series D,5.0,VC,11.0,,,,0
+Toutiao,2012,China,Other,3100000000.0,21.854667948760092,Series E,6.0,VC,6.0,,,,0
+Megvii,2011,China,High Tech,1980000000.0,21.406362682157905,Series D,5.0,Corporate/Other,14.0,,,,0
+HEYTEA,2012,China,Other,578000000.0,20.175084428366755,Series C,4.0,Corporate/Other,9.0,,,,0
+Checkout.com,2012,United Kingdom,FinTech,1830000000.0,21.327581804346188,Series D,5.0,Corporate/Other,10.0,,,,0
+Metro Bank,2010,United Kingdom,Other,564000000.0,20.150564811235384,Seed,1.0,Corporate/Other,13.0,,,,0
+CoreWeave,2017,United States,Other,2380000000.0,21.590366325049963,Public,3.0,Corporate/Other,9.0,,,03/28/2025,1
+Moderna,2010,United States,HealthTech,2780000000.0,21.74571676500867,Public,3.0,Corporate/Other,15.0,,,12/07/2018,1
+World View,2013,United States,Other,2670000000.0,21.7053443097331,Acquired,3.0,Corporate/Other,12.0,,03/23/2026,,1
+Snapchat,2011,United States,Consumer,2620000000.0,21.686440155101096,Public,3.0,Corporate/Other,7.0,,,03/03/2017,1
+Airbnb,2008,United States,Consumer,3070000000.0,21.84494339887125,Public,3.0,Corporate/Other,12.0,,,02/05/2010,1
+SoFi,2011,United States,FinTech,3040000000.0,21.83512335269349,Public,3.0,Corporate/Other,13.0,,,06/01/2021,1
+Instacart,2012,United States,Retail,2930000000.0,21.798268260316686,Public,3.0,VC,9.0,,,09/19/2023,1
+Cerebras,2015,United States,Other,2820000000.0,21.760002722251045,Public,3.0,Corporate/Other,11.0,,,05/14/2026,1
+Rivian,2009,United States,Mobility,10500000000.0,23.074641094205127,Public,3.0,Corporate/Other,16.0,,,11/10/2021,1
+Cruise,2013,United States,Mobility,7720000000.0,22.76708020111263,Acquired,3.0,VC,9.0,,03/11/2016,,1
+Robinhood,2013,United States,FinTech,5730000000.0,22.46898136784758,Public,3.0,VC,9.0,,,07/29/2021,1
+AbbVie,2012,United States,HealthTech,14700000000.0,23.41111333079913,Public,3.0,Corporate/Other,6.0,,,12/14/2012,1
+Uber,2009,United States,Mobility,13200000000.0,23.303482666614492,Public,3.0,Corporate/Other,11.0,,,05/09/2019,1
+Sapphire Foods,2009,India,Consumer,155000000.0,18.858935681335133,Public,3.0,Corporate/Other,12.0,,,11/18/2021,1
+DoorDash,2013,United States,Retail,2500000000.0,21.639556569220566,Public,3.0,VC,7.0,,,12/09/2020,1
+Flo,2015,United Kingdom,HealthTech,269000000.0,19.410221941283584,Series C,4.0,Corporate/Other,9.0,,,,0
+Marshmallow,2017,United Kingdom,Other,161000000.0,18.896914929159916,Series C,4.0,VC,8.0,,,,0
+IoTeX,2017,United Kingdom,High Tech,50000000.0,17.72753358339242,Series A,2.0,VC,8.0,,,,0
+Triniti Interactive,2009,China,Other,,,Acquired,3.0,Unknown,1.0,40M,,-,1
+Wangyuan,2009,China,Other,,,Acquired,3.0,Corporate/Other,15.0,,,-,1
+Stelis Biosource,2012,India,Other,195000000.0,19.088510121656228,Series C,4.0,Corporate/Other,9.0,,,,0
+SBFC,2008,India,FinTech,195000000.0,19.088510121656228,Public,3.0,Corporate/Other,14.0,,,08/16/2023,1
+JSW Cement,2009,India,Other,193000000.0,19.078200752050506,Public,3.0,VC,14.0,,,08/14/2025,1
+Gousto,2012,United Kingdom,Food and Agriculture Tech,541000000.0,20.108929838659183,Series F,7.0,Corporate/Other,10.0,,,,0
+LemFi,2020,United Kingdom,FinTech,86900000.0,18.2802686017431,Series B,3.0,Corporate/Other,6.0,,,,0
+Matillion,2010,United Kingdom,Enterprise Applications,312000000.0,19.558513748978886,Series E,6.0,VC,12.0,,,,0
+Zilch,2018,United Kingdom,FinTech,566000000.0,20.154104637934243,Series D,5.0,VC,7.0,,,,0
+Yonder,2020,United Kingdom,Consumer,81400000.0,18.214885843257782,Series B,3.0,Corporate/Other,5.0,,,,0
+ComplyAdvantage,2014,United Kingdom,FinTech,171000000.0,18.95717412031489,Series C,4.0,VC,7.0,,,,0
+Huma,2011,United Kingdom,HealthTech,355000000.0,19.687628350256592,Series D,5.0,Corporate/Other,14.0,,,,0
+Fresha,2015,United Kingdom,Retail,285000000.0,19.467999741741696,Series C,4.0,Corporate/Other,11.0,,,,0
+Revolut,2015,United Kingdom,FinTech,1990000000.0,21.411400476185324,Series E,6.0,Corporate/Other,10.0,,,,0
+Monzo,2015,United Kingdom,FinTech,1810000000.0,21.316592682776633,Series I,10.0,VC,10.0,,,,0
+Lockin,2014,China,High Tech,152000000.0,18.839391085389497,Series D,5.0,VC,8.0,,,,0
+Hello Bike,2016,China,Consumer,2510000000.0,21.64354859048851,Series E,6.0,VC,2.0,,,,0
+SpinQ,2018,China,High Tech,294000000.0,19.499090328704316,Series D,5.0,Corporate/Other,8.0,,,,0
+Transwarp,2013,China,Enterprise Applications,188000000.0,19.05195252611337,Series D,5.0,VC,6.0,,,,0
+Multiverse,2016,United Kingdom,Enterprise Applications,485000000.0,19.999659450963613,Series D,5.0,Corporate/Other,10.0,,,,0
+R3,2015,United Kingdom,FinTech,112000000.0,18.53400943818794,Series A,2.0,Corporate/Other,4.0,,,,0
+Reap,2018,China,FinTech,,,Acquired,3.0,Unknown,8.0,600M,,-,1
+MMOGA,2008,China,Other,,,Acquired,3.0,Unknown,7.0,343M,,-,1
+HKTaxi,2013,China,Consumer,,,Acquired,3.0,VC,8.0,,,-,1
+RedBox Storage,2014,China,Consumer,,,Acquired,3.0,Unknown,4.0,50M,,-,1
+AYEFin,2014,India,FinTech,164000000.0,18.915376991886035,Public,3.0,Corporate/Other,10.0,,,02/16/2026,1
+Vogo,2015,India,Mobility,159000000.0,18.884414766473814,Acquired,3.0,VC,6.0,,03/28/2022,,1
+Fotor,2009,China,Consumer,7600000.0,15.843658936835498,Series B,3.0,Corporate/Other,8.0,,,,0
+Moneybox,2015,United Kingdom,FinTech,124000000.0,18.635792131633828,Series D,5.0,Corporate/Other,10.0,,,,0
+Cuvva,2014,United Kingdom,Consumer,27200000.0,17.11872756803093,Series A,2.0,Corporate/Other,8.0,,,,0
+Allica Bank,2019,United Kingdom,FinTech,503000000.0,20.036100730052084,Series D,5.0,VC,7.0,,,,0
+Let's Do This,2016,United Kingdom,Consumer,80100000.0,18.198786424522982,Series B,3.0,VC,6.0,,,,0
+Oviva,2014,United Kingdom,HealthTech,118000000.0,18.586195190904515,Series D,5.0,VC,12.0,,,,0
+Zen Educate,2017,United Kingdom,Other,76300000.0,18.150183509360843,Series B,3.0,VC,7.0,,,,0
+Perspectum,2012,United Kingdom,HealthTech,140000000.0,18.757152987716434,Series C,4.0,VC,13.0,,,,0
+Tripledot,2017,United Kingdom,Other,202000000.0,19.123778260315973,Series B,3.0,Corporate/Other,5.0,,,,0
+Fundrise,2010,United States,FinTech,53700000.0,17.798923578101068,Series A,2.0,Corporate/Other,11.0,,,,0
+FundersClub,2012,United States,FinTech,6000000.0,15.607270193858982,Seed,1.0,VC,0.0,,,,0
+Brave,2015,United States,Consumer,7000000.0,15.76142084987672,Seed,1.0,Corporate/Other,1.0,,,,0
+Moneyfarm,2011,United Kingdom,FinTech,199000000.0,19.108815387713893,Series D,5.0,VC,14.0,,,,0
+Yoto,2015,United Kingdom,EdTech,59400000.0,17.89980480116789,Series B,3.0,VC,9.0,,,,0
+WorldRemit,2010,United Kingdom,FinTech,365000000.0,19.71540791428649,Series D,5.0,VC,9.0,,,,0
+Voxpopme,2013,United Kingdom,Enterprise Applications,28000000.0,17.147715103853763,Series A,2.0,VC,6.0,,,,0
+Aztec,2018,United Kingdom,FinTech,119000000.0,18.594634059479166,Series B,3.0,Corporate/Other,4.0,,,,0
+Bloom & Wild,2013,United Kingdom,Consumer,174000000.0,18.974565862925928,Series D,5.0,Corporate/Other,8.0,,,,0
+Crowdcube,2010,United Kingdom,FinTech,62900000.0,17.95705673756892,Series C,4.0,VC,11.0,,,,0
+TrueLayer,2016,United Kingdom,FinTech,322000000.0,19.590062106614273,Series E,6.0,Corporate/Other,10.0,,,,0
+Fetch.ai,2017,United Kingdom,High Tech,61900000.0,17.941030753809912,Series C,4.0,Corporate/Other,7.0,,,,0
+Signal AI,2013,United Kingdom,Enterprise Applications,268000000.0,19.406497542206473,Series E,6.0,Corporate/Other,12.0,,,,0
+Behavox,2014,United Kingdom,FinTech,343000000.0,19.653241008045665,Series C,4.0,VC,12.0,,,,0
+MoonPay,2018,United States,FinTech,645000000.0,20.284760876310433,Series A,2.0,VC,7.0,,,,0
+CoinList,2017,United States,FinTech,119000000.0,18.594634059479166,Series A,2.0,Corporate/Other,4.0,,,,0
+Aptus Value Housing Finance India,2009,India,FinTech,188000000.0,19.05195252611337,Public,3.0,VC,10.0,,,08/24/2021,1
+Fusion Finance,2010,India,FinTech,201000000.0,19.118815470998474,Public,3.0,Corporate/Other,9.0,,,11/15/2022,1
+Leverage Edu,2017,United Kingdom,EdTech,60300000.0,17.91484267828116,Series C,4.0,Corporate/Other,9.0,,,,0
+Stasher,2015,United Kingdom,Consumer,3720000.0,15.129234495066498,Series A,2.0,Corporate/Other,5.0,,,,0
+Improbable,2012,United Kingdom,High Tech,937000000.0,20.65819384126993,Series D,5.0,Corporate/Other,10.0,,,,0
+Rapyd,2016,United Kingdom,FinTech,1010000000.0,20.733216168789678,Series F,7.0,VC,9.0,,,,0
+Mews,2012,United Kingdom,Other,710000000.0,20.380775529408087,Series D,5.0,Corporate/Other,14.0,,,,0
+BlueStone,2011,India,Retail,255000000.0,19.35677410704427,Public,3.0,Corporate/Other,14.0,,,08/19/2025,1
+MedGenome,2013,India,Other,264000000.0,19.39145966489847,Series E,6.0,Corporate/Other,12.0,,,,0
+Amagi,2008,India,Enterprise Applications,264000000.0,19.39145966489847,Public,3.0,Corporate/Other,14.0,,,01/21/2026,1
+Northern Arc Capital,2008,India,FinTech,283000000.0,19.46095745914108,Public,3.0,Corporate/Other,16.0,,,09/24/2024,1
+Physics Wallah,2020,India,EdTech,275000000.0,19.432281659267208,Public,3.0,VC,4.0,,,11/18/2025,1
+Vistara,2014,India,Consumer,273000000.0,19.424982356812237,Acquired,3.0,Corporate/Other,4.0,,11/21/2022,,1
+Apollo 24|7,2020,India,Other,297000000.0,19.509242700133978,Late Stage,9.0,Corporate/Other,4.0,,,,0
+MobiKwik,2009,India,FinTech,284000000.0,19.464484799646605,Public,3.0,Corporate/Other,15.0,,,12/18/2024,1
+Theta Token,2016,United States,Other,9260000.0,16.041214714613716,Series A,2.0,Corporate/Other,7.0,,,,0
+Moises,2019,United States,High Tech,40200000.0,17.50937757846487,Series A,2.0,Corporate/Other,5.0,,,,0
+Splitwise,2011,United States,FinTech,30500000.0,17.233237274364523,Series A,2.0,Corporate/Other,10.0,,,,0
+Bubble,2012,United States,Enterprise Infrastructure,106000000.0,18.478949661510303,Series A,2.0,Corporate/Other,9.0,,,,0
+Audius,2018,United States,FinTech,16100000.0,16.59432989206649,Series A,2.0,Corporate/Other,3.0,,,,0
+Stability AI,2019,United States,High Tech,181000000.0,19.01400759475496,Seed,1.0,VC,5.0,,,,0
+Bandhan Bank,2014,India,FinTech,259000000.0,19.372338623524815,Public,3.0,Corporate/Other,1.0,,,03/27/2018,1
+Zoomcar,2012,India,Mobility,258000000.0,19.36847014676186,Public,3.0,Angel,14.0,,,01/07/2022,1
+Kajabi,2010,United States,Other,550000000.0,20.125428838008972,Series A,2.0,Corporate/Other,11.0,,,,0
+Telcoin,2013,United States,FinTech,35000000.0,17.370858648025116,Seed,1.0,VC,12.0,,,,0
+Rainbow,2019,United States,FinTech,21000000.0,16.860033043306743,Series A,2.0,Corporate/Other,3.0,,,,0
+Fable,2019,United States,Other,28800000.0,17.175885979828397,Series A,2.0,Corporate/Other,2.0,,,,0
+Injective,2018,United States,FinTech,52600000.0,17.778226696719344,Series A,2.0,VC,4.0,,,,0
+Rockbot,2010,United States,Consumer,4110000.0,15.22893382978139,Series A,2.0,VC,5.0,,,,0
+Huckleberry,2018,United States,HealthTech,16000000.0,16.588099342704055,Series A,2.0,VC,3.0,,,,0
+OakNorth Bank,2015,United Kingdom,FinTech,962000000.0,20.684525009669482,Series C,4.0,Corporate/Other,6.0,,,,0
+Wintermute,2017,United Kingdom,FinTech,56800000.0,17.855046901297012,Series C,4.0,Corporate/Other,7.0,,,,0
+Teya,2019,United Kingdom,FinTech,845000000.0,20.55484718650488,Series C,4.0,Corporate/Other,2.0,,,,0
+Ev.energy,2018,United Kingdom,Energy Tech,46000000.0,17.6441519761925,Series B,3.0,Corporate/Other,6.0,,,,0
+Uniqode,2011,United States,Enterprise Applications,30100000.0,17.220035762941695,Series A,2.0,Corporate/Other,12.0,,,,0
+Bold Voice,2020,United States,EdTech,31000000.0,17.249497794707484,Series A,2.0,Corporate/Other,5.0,,,,0
+Unstoppable Domains,2018,United States,Other,70000000.0,18.064005814299346,Series A,2.0,Corporate/Other,4.0,,,,0
+Hatch,2013,United States,Other,8650000.0,15.973069994514992,Series A,2.0,VC,6.0,,,,0
+Noah,2020,United Kingdom,FinTech,22000000.0,16.906553056777135,Seed,1.0,Corporate/Other,5.0,,,,0
+Relation,2019,United Kingdom,HealthTech,116000000.0,18.569100757691327,Seed,1.0,VC,6.0,,,,0
+Mission Zero,2020,United Kingdom,Other,32800000.0,17.305939103842178,Series A,2.0,VC,4.0,,,,0
+Monolith,2016,United Kingdom,Enterprise Applications,14600000.0,16.496532155171714,Series A,2.0,Corporate/Other,5.0,,,,0
+wamo,2018,United Kingdom,FinTech,19700000.0,16.796129244469636,Series A,2.0,VC,8.0,,,,0
+XYZ Reality,2017,United Kingdom,Other,34500000.0,17.356469910987094,Series A,2.0,VC,4.0,,,,0
+Closedloop Medicine,2017,United Kingdom,HealthTech,30000000.0,17.216707972959764,Series A,2.0,Corporate/Other,4.0,,,,0
+Nu Quantum,2018,United Kingdom,High Tech,72100000.0,18.0935646161248,Series A,2.0,VC,7.0,,,,0
+Rev,2010,United States,Enterprise Applications,4900000.0,15.404745967162468,Series A,2.0,VC,3.0,,,,0
+Gumroad,2011,United States,Other,16200000.0,16.600521861931007,Series A,2.0,Corporate/Other,13.0,,,,0
+Kairos,2011,United States,FinTech,19600000.0,16.791040175221152,Series A,2.0,Angel,8.0,,,,0
+Mercato,2015,United States,Food and Agriculture Tech,40800000.0,17.524192663884193,Series A,2.0,Corporate/Other,6.0,,,,0
+Oxford Medical Simulation,2017,United Kingdom,HealthTech,21600000.0,16.888203918950687,Series A,2.0,Corporate/Other,9.0,,,,0
+F6S Network,2011,United Kingdom,FinTech,1200000.0,13.997832948091215,Seed,1.0,Corporate/Other,11.0,,,,0
+Kinomica,2017,United Kingdom,HealthTech,5160000.0,15.456447331256177,Series A,2.0,Corporate/Other,3.0,,,,0
+SeedLegals,2017,United Kingdom,FinTech,6110000.0,15.625437494813886,Series A,2.0,VC,2.0,,,,0
+Virgin Voyages,2014,United States,Consumer,1100000000.0,20.818576017659826,Seed,1.0,Corporate/Other,9.0,,,,0
+Beacons AI,2017,United States,Enterprise Applications,29800000.0,17.21001898503268,Series A,2.0,Corporate/Other,5.0,,,,0
+Mask Network,2018,United States,Enterprise Infrastructure,5000000.0,15.424948670398354,Series A,2.0,VC,3.0,,,,0
+FabFitfun,2010,United States,Retail,94600000.0,18.36516804459293,Series A,2.0,Corporate/Other,9.0,,,,0
+Fireflies,2016,United States,High Tech,19000000.0,16.759949589762293,Series A,2.0,VC,5.0,,,,0
+StartEngine,2011,United States,FinTech,124000000.0,18.635792131633828,Series A,2.0,VC,15.0,,,,0
+Character.ai,2021,United States,Other,193000000.0,19.078200752050506,Series A,2.0,Corporate/Other,2.0,,,,0
+Vested Finance,2015,United States,FinTech,25800000.0,17.065885088651534,Series A,2.0,Corporate/Other,10.0,,,,0
+Turtlemint,2015,India,FinTech,220000000.0,19.20913810886209,Public,3.0,VC,7.0,,,06/29/2026,1
+Zifo,2008,India,Other,251000000.0,19.34096350108012,Series D,5.0,Corporate/Other,14.0,,,,0
+Shadowfax,2015,India,Other,247000000.0,19.324898898640836,Public,3.0,VC,10.0,,,01/28/2026,1
+Cult.fit,2016,India,Other,714000000.0,20.38639352170442,Series G,8.0,Corporate/Other,10.0,,,,0
+CB Insights,2009,United States,FinTech,10000000.0,16.118095750958314,Series A,2.0,Corporate/Other,6.0,,,,0
+Arca,2018,United States,Other,10000000.0,16.118095750958314,Series A,2.0,VC,3.0,,,,0
+Mode Mobile,2017,United States,FinTech,4290000.0,15.271797524004405,Seed,1.0,VC,8.0,,,,0
+TULU,2019,United States,Retail,42000000.0,17.553180200057167,Series A,2.0,VC,6.0,,,,0
+Aumet,2016,United States,HealthTech,20300000.0,16.8261314932731,Series A,2.0,VC,10.0,,,,0
+Yotta,2020,United States,FinTech,21200000.0,16.86951178681205,Series A,2.0,VC,1.0,,,,0
+Krisp Technologies,2018,United States,High Tech,15500000.0,16.5563506464056,Series A,2.0,VC,3.0,,,,0
+Amenify,2016,United States,Other,24000000.0,16.993564429978885,Series A,2.0,Corporate/Other,7.0,,,,0
+Schoox,2010,United States,Enterprise Applications,8460000.0,15.950859849785708,Series A,2.0,PE,11.0,,,,0
+Faraday,2012,United States,Other,12000000.0,16.300417291085605,Series A,2.0,Corporate/Other,9.0,,,,0
+AdvantageClub.ai,2016,United States,Enterprise Applications,11000000.0,16.213405921671733,Series A,2.0,VC,8.0,,,,0
+Golf Genius Software,2009,United States,Consumer,5000000.0,15.424948670398354,Series A,2.0,VC,11.0,,,,0
+Aftershoot,2020,United States,Consumer,16100000.0,16.59432989206649,Series A,2.0,Corporate/Other,4.0,,,,0
+Vivoo,2017,United States,HealthTech,6780000.0,15.729487807409193,Series A,2.0,Corporate/Other,4.0,,,,0
+Pray,2016,United States,Consumer,16000000.0,16.588099342704055,Series A,2.0,Corporate/Other,2.0,,,,0
+CoinTracker,2017,United States,FinTech,102000000.0,18.440483381052466,Series A,2.0,VC,5.0,,,,0
+Centrifuge,2017,United States,FinTech,27100000.0,17.115044322750297,Series A,2.0,VC,9.0,,,,0
+Just,2014,United States,Other,15300000.0,16.54336345172214,Series A,2.0,VC,9.0,,,,0
+Hive,2015,United States,Enterprise Applications,28000000.0,17.147715103853763,Series A,2.0,Angel,6.0,,,,0
+Traba,2021,United States,Enterprise Applications,45600000.0,17.63541829641444,Series A,2.0,VC,2.0,,,,0
+Therabody,2018,United States,HealthTech,165000000.0,18.92145603792546,Series A,2.0,Corporate/Other,4.0,,,,0
+Joy,2015,United States,Retail,41600000.0,17.543610749269952,Series A,2.0,VC,10.0,,,,0
+Fourthwall,2019,United States,Retail,17000000.0,16.648723960844016,Series A,2.0,Corporate/Other,2.0,,,,0
+Chai Research,2021,United States,High Tech,55000000.0,17.822843761378564,Seed,1.0,VC,4.0,,,,0
+ThinkMarkets,2010,United Kingdom,FinTech,10000000.0,16.118095750958314,Series A,2.0,VC,12.0,,,,0
+Alchemab,2019,United Kingdom,Life Sciences,149000000.0,18.819456870621142,Series A,2.0,Corporate/Other,7.0,,,,0
+Save Your Wardrobe,2017,United Kingdom,Consumer,3680000.0,15.118423581884207,Seed,1.0,Corporate/Other,4.0,,,,0
+Whering,2020,United Kingdom,Consumer,7000000.0,15.76142084987672,Seed,1.0,Corporate/Other,6.0,,,,0
+Currensea,2017,United Kingdom,FinTech,10600000.0,16.176364653421913,Seed,1.0,VC,7.0,,,,0
+Syndicate Room,2013,United Kingdom,FinTech,5170000.0,15.458383439908191,Seed,1.0,Corporate/Other,3.0,,,,0
+Zapier,2011,United States,Enterprise Applications,2680000.0,14.801327725621299,Seed,1.0,Corporate/Other,3.0,,,,0
+Wahoo Fitness,2010,United States,HealthTech,950000.0,13.76421831620775,Series A,2.0,Corporate/Other,11.0,,,,0
+Oben Electric,2020,India,Energy Tech,37600000.0,17.442514634955867,Series A,2.0,Corporate/Other,5.0,,,,0
+Statiq,2020,India,High Tech,45500000.0,17.6332229058992,Series A,2.0,Corporate/Other,6.0,,,,0
+KisanKonnect,2020,India,Food and Agriculture Tech,25400000.0,17.050259771358842,Series A,2.0,Angel,5.0,,,,0
+Liquide Solutions,2021,India,FinTech,4470000.0,15.312899190303373,Seed,1.0,Corporate/Other,5.0,,,,0
+DrinkPrime,2016,India,High Tech,18000000.0,16.705882371415992,Series A,2.0,Corporate/Other,10.0,,,,0
+Dozee,2015,India,HealthTech,41900000.0,17.550796408758714,Series A,2.0,Corporate/Other,11.0,,,,0
+Octane,2016,United States,High Tech,14000000.0,16.454567959008102,Series A,2.0,VC,5.0,,,,0
+Blu-Smart,2019,India,Consumer,159000000.0,18.884414766473814,Series A,2.0,Corporate/Other,5.0,,,,0
+Mintoak,2017,India,FinTech,30600000.0,17.236510599602347,Series A,2.0,VC,8.0,,,,0
+IGP,2015,India,Consumer,5140000.0,15.452563831983857,Seed,1.0,Corporate/Other,5.0,,,,0
+TrueFan AI,2020,India,Enterprise Applications,21100000.0,16.86478364583966,Series A,2.0,Corporate/Other,6.0,,,,0
+Recur Club,2021,India,FinTech,15300000.0,16.54336345172214,Series A,2.0,VC,5.0,,,,0
+Airpay,2012,India,FinTech,3630000.0,15.104743481723089,Series A,2.0,VC,5.0,,,,0
+TrulyMadly,2013,India,Consumer,9290000.0,16.044449218432643,Seed,1.0,VC,9.0,,,,0
+Playo,2014,India,Consumer,2620000.0,14.778685257416596,Seed,1.0,VC,7.0,,,,0
+Fresh Bus,2019,India,Consumer,15600000.0,16.562781536322326,Series A,2.0,Corporate/Other,7.0,,,,0
+Spyne.ai,2018,India,Consumer,25400000.0,17.050259771358842,Series A,2.0,Corporate/Other,7.0,,,,0
+Nestasia,2019,India,Retail,12500000.0,16.341239282272525,Series A,2.0,Corporate/Other,5.0,,,,0
+LoveLocal,2015,India,Food and Agriculture Tech,25700000.0,17.062001588775953,Series A,2.0,VC,7.0,,,,0
+Collective Artists Network,2009,India,Other,16500000.0,16.61887099947687,Series A,2.0,VC,15.0,,,,0
+3evi,2019,India,Energy Tech,32100000.0,17.284366619252893,Series A,2.0,Corporate/Other,6.0,,,,0
+FITTR,2016,India,HealthTech,19900000.0,16.806230339945976,Series A,2.0,Corporate/Other,10.0,,,,0
+Sweet Karam Coffee,2015,India,Food and Agriculture Tech,15000000.0,16.52356082573315,Series A,2.0,VC,11.0,,,,0
+Start.io,2010,United States,Enterprise Applications,4300000.0,15.274125813221904,Series A,2.0,Corporate/Other,3.0,,,,0
+Scentbird,2013,United States,Retail,29200000.0,17.189679301485086,Series A,2.0,Corporate/Other,10.0,,,,0
+Hiya,2016,United States,Consumer,30700000.0,17.239773245130714,Series A,2.0,VC,7.0,,,,0
+Replika,2015,United States,Other,11000000.0,16.213405921671733,Series A,2.0,VC,3.0,,,,0
+RentRedi,2016,United States,Other,15900000.0,16.58182973008354,Series A,2.0,VC,6.0,,,,0
+Spendflo,2020,United States,FinTech,15400000.0,16.54987813231892,Series A,2.0,Corporate/Other,3.0,,,,0
+ConveGenius,2013,India,EdTech,16400000.0,16.612791953770035,Series A,2.0,VC,11.0,,,,0
+FRND,2019,India,Consumer,8680000.0,15.976532201843899,Series A,2.0,Corporate/Other,2.0,,,,0
+Yes Madam,2016,India,Retail,5380000.0,15.498199118011556,Series A,2.0,Corporate/Other,10.0,,,,0
+Alt Mobility,2020,India,Consumer,17300000.0,16.666217117271472,Series A,2.0,VC,5.0,,,,0
+Bhive,2014,India,Other,3090000.0,14.94368197249847,Seed,1.0,Corporate/Other,11.0,,,,0
+Smytten,2015,India,Retail,23800000.0,16.98519618065851,Series A,2.0,VC,9.0,,,,0
+TractorJunction,2017,India,Other,25900000.0,17.069753565279804,Series A,2.0,Corporate/Other,8.0,,,,0
+Bolt.Earth,2017,India,Energy Tech,29600000.0,17.20328495307807,Series A,2.0,Corporate/Other,8.0,,,,0
+EKA,2019,India,Energy Tech,179000000.0,19.00289636939162,Series A,2.0,Corporate/Other,6.0,,,,0
+LendenClub,2015,India,FinTech,11900000.0,16.29204904211537,Series A,2.0,VC,6.0,,,,0
+Kreedo,2013,India,EdTech,6300000.0,15.656060350091908,Series A,2.0,Corporate/Other,11.0,,,,0
+Meal of the Moment,2017,India,Other,6000000.0,15.607270193858982,Series A,2.0,VC,8.0,,,,0
+Inc42,2015,India,Other,5760000.0,15.56644820628317,Seed,1.0,Corporate/Other,10.0,,,,0
+Easebuzz,2014,India,FinTech,34000000.0,17.341871111992198,Series A,2.0,VC,11.0,,,,0
+Visit Health,2016,India,Enterprise Applications,7790000.0,15.868351546216628,Series A,2.0,VC,8.0,,,,0
+Republic,2016,India,Other,20600000.0,16.840801682303496,Series A,2.0,VC,3.0,,,,0
+Sleepy Owl,2016,India,Food and Agriculture Tech,12000000.0,16.300417291085605,Series A,2.0,VC,10.0,,,,0
+Oxyzo,2016,India,FinTech,201000000.0,19.118815470998474,Series A,2.0,Corporate/Other,9.0,,,,0
+Deconstruct,2020,India,Retail,10400000.0,16.15731646026544,Series A,2.0,VC,4.0,,,,0
+FamApp,2019,India,FinTech,42700000.0,17.569709501618057,Series A,2.0,Corporate/Other,2.0,,,,0
+Futwork,2016,India,Enterprise Applications,4030000.0,15.209277182061793,Series A,2.0,Corporate/Other,8.0,,,,0
+QNu Labs,2016,India,High Tech,22300000.0,16.920097281273396,Series A,2.0,Corporate/Other,9.0,,,,0
+HexaHealth,2021,India,HealthTech,18500000.0,16.733281344102608,Series A,2.0,VC,3.0,,,,0
+Rooter,2016,India,Other,46000000.0,17.6441519761925,Series A,2.0,Corporate/Other,7.0,,,,0
+Prozo,2014,India,Retail,20200000.0,16.821193211876384,Series A,2.0,VC,11.0,,,,0
+Zostel,2013,India,Consumer,14800000.0,16.51013780630191,Series A,2.0,Corporate/Other,2.0,,,,0
+Astrotalk,2017,India,Consumer,29600000.0,17.20328495307807,Series A,2.0,Corporate/Other,7.0,,,,0
+Zingbus,2019,India,Consumer,16400000.0,16.612791953770035,Series A,2.0,Corporate/Other,5.0,,,,0
+Namma Yatri,2012,India,Consumer,15400000.0,16.54987813231892,Seed,1.0,Corporate/Other,14.0,,,,0
+CIEL HR,2015,India,Other,15900000.0,16.58182973008354,Series A,2.0,Corporate/Other,11.0,,,,0
+Sid's Farm,2016,India,Food and Agriculture Tech,19400000.0,16.780783675579947,Series A,2.0,Corporate/Other,10.0,,,,0
+Toddle,2019,India,EdTech,29600000.0,17.20328495307807,Series A,2.0,VC,6.0,,,,0
+Powerplay,2020,India,Other,15600000.0,16.562781536322326,Series A,2.0,Corporate/Other,5.0,,,,0
+CtrlS,2008,India,Enterprise Infrastructure,78200000.0,18.174780218303262,Series A,2.0,Corporate/Other,18.0,,,,0
+Officebanao,2021,India,Other,14000000.0,16.454567959008102,Series A,2.0,Corporate/Other,4.0,,,,0
+Appreciate,2019,India,FinTech,5690000.0,15.554220981849422,Seed,1.0,Corporate/Other,4.0,,,,0
+Pluckk,2017,India,Food and Agriculture Tech,31900000.0,17.278116599103036,Series A,2.0,VC,9.0,,,,0
+Digio,2016,India,Enterprise Applications,11900000.0,16.29204904211537,Seed,1.0,Corporate/Other,6.0,,,,0
+Artium Academy,2021,India,EdTech,6740000.0,15.72357063125643,Series A,2.0,VC,3.0,,,,0
+Neuron Energy,2018,India,Energy Tech,9610000.0,16.078314885004744,Series A,2.0,Corporate/Other,7.0,,,,0
+Pidge,2019,India,Consumer,23800000.0,16.98519618065851,Series A,2.0,Corporate/Other,6.0,,,,0
+Time Kettle,2016,China,High Tech,1400000.0,14.151983508870947,Series A,2.0,VC,6.0,,,,0
+ELLIPAL,2017,China,FinTech,2460000.0,14.715672314412528,Seed,1.0,VC,9.0,,,,0
+BlissClub,2020,India,Consumer,21600000.0,16.888203918950687,Series A,2.0,VC,5.0,,,,0
+PagarBook,2018,India,FinTech,24800000.0,17.02635425145779,Series A,2.0,Corporate/Other,7.0,,,,0
+Magicrete,2008,India,Other,18100000.0,16.71142255148467,Seed,1.0,Corporate/Other,15.0,,,,0
+BeatRoute,2013,India,Enterprise Applications,180000.0,12.100717685412471,Seed,1.0,Corporate/Other,3.0,,,,0
+iSprout,2016,India,Other,7610000.0,15.844973861243904,Seed,1.0,Corporate/Other,9.0,,,,0
+DriveU,2015,India,Consumer,8740000.0,15.983420862048188,Seed,1.0,Corporate/Other,6.0,,,,0
+Nervos Network,2018,China,High Tech,28000000.0,17.147715103853763,Series A,2.0,VC,1.0,,,,0
+Clearbot,2019,China,Other,1750000.0,14.375126917328105,Seed,1.0,VC,7.0,,,,0
+Easyship,2014,China,Consumer,4000000.0,15.201805169084134,Series A,2.0,Corporate/Other,4.0,,,,0
+Speediance,2020,China,HealthTech,1580000.0,14.272936037914342,Seed,1.0,VC,3.0,,,,0
+NxtWave,2020,India,EdTech,35800000.0,17.393458479303888,Series A,2.0,Corporate/Other,3.0,,,,0
+YI Technology,2015,China,High Tech,90000000.0,18.31532023940565,Series A,2.0,VC,1.0,,,,0
+The Bear House,2017,India,Other,5950000.0,15.598901945589025,Series A,2.0,PE,8.0,,,,0
+India Fillings,2014,India,Enterprise Applications,7270000.0,15.799266987061275,Series A,2.0,Corporate/Other,8.0,,,,0
+Even,2020,India,HealthTech,72500000.0,18.099097133618006,Series A,2.0,VC,5.0,,,,0
+BELLAVITA,2018,India,Other,10000000.0,16.118095750958314,Series A,2.0,VC,3.0,,,,0
+Amaha,2016,India,HealthTech,20600000.0,16.840801682303496,Series A,2.0,Corporate/Other,10.0,,,,0
+Evenflow,2021,India,Retail,14500000.0,16.489659276356317,Series A,2.0,Corporate/Other,4.0,,,,0
+UPDF,2021,China,Enterprise Applications,3810000.0,15.153140009570041,Seed,1.0,Corporate/Other,2.0,,,,0
+OneKey,2020,China,FinTech,20000000.0,16.811242881518265,Series A,2.0,Corporate/Other,5.0,,,,0
+KPay,2021,China,FinTech,65000000.0,17.989897843244528,Series A,2.0,Corporate/Other,3.0,,,,0
+Hero Entertainment,2015,China,Other,288000000.0,19.478471041572444,Series A,2.0,VC,1.0,,,,0
+AUKEY,2010,China,Retail,2500000.0,14.731801689838349,Series A,2.0,VC,11.0,,,,0
+Vertaxi,2021,China,Other,42100000.0,17.555558322405577,Series A,2.0,VC,4.0,,,,0
+NeoCura,2017,China,HealthTech,38200000.0,17.458346099754813,Series A,2.0,VC,4.0,,,,0
+Quick,2021,China,Enterprise Applications,12900000.0,16.372737946851277,Series A,2.0,VC,4.0,,,,0
+VIPCODE,2017,China,EdTech,28100000.0,17.151280169891162,Series A,2.0,VC,3.0,,,,0
+CoinMetro,2017,China,FinTech,6970000.0,15.757125926208719,Series A,2.0,VC,5.0,,,,0
+FundPark,2016,China,FinTech,71000000.0,18.078190449090098,Series A,2.0,VC,9.0,,,,0
+Vivolight,2012,China,Life Sciences,28500000.0,17.1654146803266,Seed,1.0,Corporate/Other,14.0,,,,0
+Shopline,2013,China,Retail,48200000.0,17.690869599767716,Series A,2.0,VC,7.0,,,,0
+Saifang Technology,2018,China,High Tech,154000000.0,18.85246316687141,Series A,2.0,VC,5.0,,,,0
+9GAG,2008,China,Consumer,3920000.0,15.181602466868654,Seed,1.0,Corporate/Other,7.0,,,,0
+OKCoin,2013,China,FinTech,10000000.0,16.118095750958314,Series A,2.0,VC,1.0,,,,0
+Phase Scientific,2012,China,HealthTech,34000000.0,17.341871111992198,Series A,2.0,Corporate/Other,13.0,,,,0
+ThreatBook,2015,China,Enterprise Infrastructure,8400000.0,15.943742382861155,Series A,2.0,VC,9.0,,,,0
+YAS,2019,China,HealthTech,4500000.0,15.319588176962746,Seed,1.0,VC,3.0,,,,0
+Qixin Biotechnology,2017,China,Life Sciences,116000000.0,18.569100757691327,Series A,2.0,Corporate/Other,6.0,,,,0
+Zero Gravity,2021,China,Energy Tech,91800000.0,18.335122866483964,Series A,2.0,VC,5.0,,,,0
+RONA Therapeutics,2021,China,Life Sciences,68000000.0,18.035018277846262,Series A,2.0,Corporate/Other,3.0,,,,0
+CoverGo,2017,China,FinTech,15000000.0,16.52356082573315,Series A,2.0,Corporate/Other,5.0,,,,0
+Rice Robotics,2018,China,Consumer,7000000.0,15.76142084987672,Seed,1.0,VC,5.0,,,,0
+SciNeuro,2020,China,Life Sciences,153000000.0,18.845948485892656,Series A,2.0,Corporate/Other,5.0,,,,0
+StartSe,2014,China,EdTech,13500000.0,16.41820031748273,Series A,2.0,Corporate/Other,7.0,,,,0
+Multipl,2019,India,FinTech,5770000.0,15.568182811794493,Seed,1.0,Corporate/Other,6.0,,,,0
+Technosport,2015,India,Other,32400000.0,17.293669011626754,Series A,2.0,Corporate/Other,11.0,,,,0
+Meross,2016,China,Other,2140000.0,14.576316854287645,Series A,2.0,VC,3.0,,,,0
+TNG Wallet,2013,China,FinTech,115000000.0,18.560442695023177,Series A,2.0,VC,4.0,,,,0
+Goxip,2015,China,Consumer,8020000.0,15.897449104530969,Series A,2.0,Corporate/Other,3.0,,,,0
+HPC-AI,2021,China,High Tech,78000000.0,18.17221939747438,Series A,2.0,VC,3.0,,,,0
+Argo Biopharma,2021,China,Life Sciences,104000000.0,18.459901466721032,Series A,2.0,VC,2.0,,,,0
+Ractigen,2015,China,Life Sciences,17100000.0,16.65458907995242,Series A,2.0,Corporate/Other,7.0,,,,0
+Gymshark,2012,United Kingdom,Other,261000000.0,19.380030969118383,Series A,2.0,Corporate/Other,8.0,,,,0
+Antiverse,2017,United Kingdom,Enterprise Infrastructure,20000000.0,16.811242881518265,Series A,2.0,Corporate/Other,9.0,,,,0
+Creditspring,2016,United Kingdom,FinTech,88600000.0,18.29964242686199,Series A,2.0,Corporate/Other,6.0,,,,0
+Logically,2017,United Kingdom,Enterprise Applications,37000000.0,17.426428497635523,Series A,2.0,Corporate/Other,5.0,,,,0
+Transak,2019,United Kingdom,FinTech,37000000.0,17.426428497635523,Series A,2.0,VC,7.0,,,,0
+Wealthyhood,2020,United Kingdom,FinTech,11600000.0,16.266515742283485,Seed,1.0,VC,6.0,,,,0
+Microblink,2013,United Kingdom,Enterprise Infrastructure,60000000.0,17.909855136853043,Series A,2.0,Corporate/Other,7.0,,,,0
+Connectd,2019,United Kingdom,FinTech,15700000.0,16.5691713340128,Series A,2.0,Corporate/Other,6.0,,,,0
+GetGround,2018,United Kingdom,FinTech,25300000.0,17.04631499322344,Series A,2.0,Corporate/Other,4.0,,,,0
+Altitude Angel,2014,United Kingdom,High Tech,22600000.0,16.933460508490302,Series A,2.0,VC,9.0,,,,0
+Emma,2017,United Kingdom,FinTech,7640000.0,15.848908292032746,Seed,1.0,Corporate/Other,4.0,,,,0
+Embargo,2017,United Kingdom,Enterprise Applications,5470000.0,15.514789357213504,Series A,2.0,Corporate/Other,8.0,,,,0
+Snappy Shopper,2013,United Kingdom,Food and Agriculture Tech,43400000.0,17.585970022112107,Series A,2.0,VC,9.0,,,,0
+Griffin,2017,United Kingdom,FinTech,67400000.0,18.02615559071933,Series A,2.0,VC,7.0,,,,0
+Texthelp,2018,United Kingdom,EdTech,123000000.0,18.627694921466773,Seed,1.0,Corporate/Other,5.0,,,,0
+Diliigent Power,2010,India,Energy Tech,389000000.0,19.779089904153416,Acquired,3.0,Corporate/Other,5.0,,08/19/2022,,1
+Urban Company,2014,India,Consumer,376000000.0,19.745099704013743,Public,3.0,Corporate/Other,8.0,,,09/17/2025,1
+Xiaohongshu,2013,China,Retail,900000000.0,20.617905322399697,Series F,7.0,Corporate/Other,11.0,,,,0
+BITMAIN,2013,China,FinTech,950000000.0,20.671972543611492,Series C,4.0,VC,5.0,,,,0
+Cologix,2010,United States,Enterprise Infrastructure,1080000000.0,20.800226879008466,Acquired,3.0,VC,14.0,,02/02/2017,,1
+Viu Video,2015,China,Other,410000000.0,19.831667720101652,Public,3.0,VC,9.0,,,,1
+Kika Keyboard,2011,China,Consumer,94100000.0,18.359868615182602,Series B,3.0,VC,8.0,,,,0
+Nubia,2012,China,Retail,297000000.0,19.509242700133978,Late Stage,9.0,Corporate/Other,8.0,,,,0
+InnoLight,2008,China,Other,38000000.0,17.453096744006448,Series C,4.0,VC,6.0,,,,0
+iPinYou,2008,China,Enterprise Applications,98000000.0,18.400478046838927,Series C,4.0,VC,7.0,,,,0
+Narwal,2016,China,High Tech,116000000.0,18.569100757691327,Series E,6.0,VC,9.0,,,,0
+Klook,2014,China,Consumer,1030000000.0,20.752824640158828,Series F,7.0,Corporate/Other,11.0,,,,0
+JollyChic,2012,China,Retail,111000000.0,18.525040768285617,Series C,4.0,VC,7.0,,,,0
+Segway-Ninebot,2012,China,Energy Tech,240000000.0,19.29614948547293,Series C,4.0,Corporate/Other,5.0,,,,0
+Tezign,2014,China,Enterprise Applications,56100000.0,17.842646388318236,Series D,5.0,VC,7.0,,,,0
+Jio,2010,India,Consumer,20100000000.0,23.72398565206119,Series G,8.0,Corporate/Other,8.0,,,,0
+ShareChat,2015,India,Consumer,1230000000.0,20.930280007143747,Series H,9.0,VC,8.0,,,,0
+API Holdings,2012,India,HealthTech,1190000000.0,20.897219144910185,Series F,7.0,Corporate/Other,12.0,,,,0
+Cars24,2015,India,Retail,1080000000.0,20.800226879008466,Series G,8.0,Corporate/Other,6.0,,,,0
+Tata Passenger Electric Mobility,2021,India,Mobility,955000000.0,20.677221899492125,Series D,5.0,VC,2.0,,,,0
+Nxtra,2013,India,Enterprise Infrastructure,952000000.0,20.67407559380606,Late Stage,9.0,Corporate/Other,13.0,,,,0
+Dream Sports,2008,India,Consumer,942000000.0,20.663515833602208,Series F,7.0,Corporate/Other,8.0,,,,0
+Zetwerk,2018,India,Other,931000000.0,20.651769836315456,Series F,7.0,VC,8.0,,,,0
+Avaada Group,2009,India,Energy Tech,879000000.0,20.59429545678711,Series A,2.0,Corporate/Other,8.0,,,,0
+Paytm Mall,2017,India,Retail,817000000.0,20.521149654048266,Series E,6.0,VC,2.0,,,,0
+Infra.Market,2016,India,Other,804000000.0,20.50510982838702,Series G,8.0,Corporate/Other,9.0,,,,0
+Rapido,2015,India,Mobility,798000000.0,20.497619156667216,Series F,7.0,VC,11.0,,,,0
+OfBusiness,2015,India,Other,776000000.0,20.469663079436152,Series G,8.0,Corporate/Other,10.0,,,,0
+Razorpay,2014,India,FinTech,742000000.0,20.424859802479364,Series F,7.0,VC,7.0,,,,0
+Eruditus,2010,India,EdTech,741000000.0,20.42351118460989,Series F,7.0,Corporate/Other,14.0,,,,0
+DMI Finance,2008,India,FinTech,734000000.0,20.414019587941187,Series E,6.0,Corporate/Other,16.0,,,,0
+Spinny,2015,India,Retail,698000000.0,20.36372966215931,Series G,8.0,Corporate/Other,10.0,,,,0
+PharmEasy,2015,India,HealthTech,688000000.0,20.349299397351107,Series F,7.0,Corporate/Other,10.0,,,,0
+Innovaccer,2014,India,HealthTech,675000000.0,20.330223250318287,Series F,7.0,Corporate/Other,8.0,,,,0
+National Highways Infra Trust,2020,India,Other,666000000.0,20.316800230006166,Series D,5.0,Corporate/Other,5.0,,,,0
+BharatPe,2018,India,FinTech,584000000.0,20.18541154250483,Series E,6.0,Corporate/Other,8.0,,,,0
+Fourth Partner Energy,2010,India,Energy Tech,564000000.0,20.150564811235384,Series D,5.0,Corporate/Other,8.0,,,,0
+Purplle,2012,India,Retail,560000000.0,20.143447343479185,Series F,7.0,Corporate/Other,12.0,,,,0
+M3M India,2010,India,Other,538000000.0,20.103369119984794,Series D,5.0,Corporate/Other,13.0,,,,0
+Snapdeal,2010,India,Retail,1770000000.0,21.29424538409712,Series H,9.0,VC,9.0,,,,0
+Eternal,2008,India,Consumer,1660000000.0,21.230083439917273,Public,3.0,VC,16.0,,,,1
+CRED,2018,India,FinTech,1480000000.0,21.11530792539811,Series H,9.0,Corporate/Other,8.0,,,,0
+WayCool,2015,India,Retail,388000000.0,19.776515900164867,Series E,6.0,VC,11.0,,,,0
+DealShare,2018,India,Other,387000000.0,19.773935253578035,Series E,6.0,VC,4.0,,,,0
+BYJU'S,2011,India,EdTech,4600000000.0,22.24932214065885,Series F,7.0,Corporate/Other,12.0,,,,0
+Ola,2010,India,Mobility,3840000000.0,22.068738203806465,Series J,11.0,Corporate/Other,12.0,,,,0
+OYO,2012,India,Consumer,3470000000.0,21.967420431193364,Series G,8.0,Corporate/Other,12.0,,,,0
+Zepto,2021,India,Retail,2340000000.0,21.57341676674337,Series H,9.0,Corporate/Other,4.0,,,,0
+Udaan,2016,India,Retail,2120000000.0,21.47468192610203,Series H,9.0,VC,10.0,,,,0
+Ninjacart,2015,India,Retail,514000000.0,20.057733825364963,Series D,5.0,Corporate/Other,11.0,,,,0
+Livspace,2014,India,Consumer,512000000.0,20.053835184956906,Series F,7.0,Corporate/Other,10.0,,,,0
+Icertis,2009,India,Enterprise Applications,497000000.0,20.024100586072976,Series F,7.0,Corporate/Other,16.0,,,,0
+Licious,2015,India,Retail,490000000.0,20.00991595110976,Series G,8.0,Corporate/Other,8.0,,,,0
+KreditBee,2017,India,FinTech,476000000.0,19.980928414296535,Series E,6.0,Corporate/Other,9.0,,,,0
+Druva,2008,India,Enterprise Applications,475000000.0,19.97882536410418,Series H,9.0,Corporate/Other,13.0,,,,0
+Chargebee,2011,India,Enterprise Applications,475000000.0,19.97882536410418,Series H,9.0,Corporate/Other,13.0,,,,0
+Moglix,2015,India,Other,471000000.0,19.970368654103833,Series F,7.0,Corporate/Other,7.0,,,,0
+Katerra,2015,United States,Other,2140000000.0,21.484071666447463,Deadpooled,0.0,Corporate/Other,5.0,,,,0
+Baseten Technologies,2019,United States,Other,2080000000.0,21.455633731140406,Series F,7.0,Corporate/Other,7.0,,,,0
+Double Eagle Energy Holdings,2009,United States,Energy Tech,2070000000.0,21.45081444470678,Series D,5.0,Corporate/Other,11.0,,,,0
+Impossible Foods,2011,United States,Consumer,2010000000.0,21.421400559514908,Series H,9.0,VC,10.0,,,,0
+Airwallex,2015,United States,FinTech,1900000000.0,21.365119723645122,Series H,9.0,VC,11.0,,,,0
+Rippling,2016,United States,Enterprise Applications,1850000000.0,21.338451476577184,Series G,8.0,VC,9.0,,,,0
+AlphaSense,2011,United States,Enterprise Applications,1740000000.0,21.27715095074756,Series F,7.0,Corporate/Other,15.0,,,,0
+Optum,2008,India,HealthTech,,,Acquired,3.0,Corporate/Other,8.0,,07/27/2026,,1
+Nuro,2016,United States,Mobility,2340000000.0,21.57341676674337,Series E,6.0,Corporate/Other,9.0,,,,0
+PsiQuantum,2015,United States,Other,2320000000.0,21.564833023055666,Series E,6.0,Corporate/Other,10.0,,,,0
+Cyera,2020,United States,Enterprise Applications,2300000000.0,21.556174960316298,Series G,8.0,VC,6.0,,,,0
+Polymarket,2020,United States,FinTech,2300000000.0,21.556174960316298,Series D,5.0,Corporate/Other,5.0,,,,0
+Redwood Materials,2017,United States,Other,2290000000.0,21.55181765494924,Series E,6.0,Corporate/Other,9.0,,,,0
+Sierra Space,2021,United States,Other,2290000000.0,21.55181765494924,Series C,4.0,Corporate/Other,5.0,,,,0
+Rad Partners,2012,United States,Enterprise Infrastructure,2220000000.0,21.52077303328105,Series E,6.0,Corporate/Other,12.0,,,,0
+Pine Gate Renewables,2016,United States,Energy Tech,1140000000.0,20.854294100230007,Series E,6.0,Corporate/Other,8.0,,,,0
+OneTrust,2016,United States,Enterprise Applications,1130000000.0,20.845483470555617,Series D,5.0,Corporate/Other,7.0,,,,0
+Varo,2015,United States,FinTech,1120000000.0,20.83659452314627,Series G,8.0,Corporate/Other,10.0,,,,0
+Footprint,2014,United States,Other,1110000000.0,20.827625853171554,Series E,6.0,Corporate/Other,9.0,,,,0
+TeraWatt,2018,United States,Energy Tech,1100000000.0,20.818576017659826,Series A,2.0,Corporate/Other,8.0,,,,0
+Ascend Elements,2015,United States,Other,1100000000.0,20.818576017659826,Series D,5.0,Corporate/Other,10.0,,,,0
+Treeline Biosciences,2021,United States,HealthTech,1100000000.0,20.818576017659826,Series A,2.0,Corporate/Other,4.0,,,,0
+Byton,2016,United States,Mobility,1200000000.0,20.9055873945737,Deadpooled,0.0,VC,4.0,,,,0
+Divvy,2017,United States,FinTech,1200000000.0,20.9055873945737,Series D,5.0,VC,4.0,,,,0
+energyRe,2009,United States,Energy Tech,1200000000.0,20.9055873945737,Late Stage,9.0,Corporate/Other,14.0,,,,0
+Emergent Cold LatAm,2017,United States,Other,1200000000.0,20.9055873945737,Series D,5.0,Corporate/Other,8.0,,,,0
+NinjaOne,2013,United States,Enterprise Applications,1180000000.0,20.888780276271444,Series C,4.0,Corporate/Other,13.0,,,,0
+Group14 Technologies,2015,United States,Other,1160000000.0,20.87168584292675,Series D,5.0,Corporate/Other,10.0,,,,0
+Carta,2012,United States,Enterprise Applications,1160000000.0,20.87168584292675,Series G,8.0,VC,9.0,,,,0
+Renewa,2021,United States,Energy Tech,1150000000.0,20.863027780191135,Series D,5.0,Corporate/Other,5.0,,,,0
+Silicon Ranch,2010,United States,Energy Tech,2350000000.0,21.57768116552801,Series G,8.0,Corporate/Other,16.0,,,,0
+KrazyBee,2016,India,FinTech,155000000.0,18.858935681335133,Series B,3.0,Corporate/Other,8.0,,,,0
+Raphe,2017,India,Other,154000000.0,18.85246316687141,Series B,3.0,VC,8.0,,,,0
+CityMall,2019,India,Retail,153000000.0,18.845948485892656,Series D,5.0,VC,6.0,,,,0
+Inkers,2015,India,Other,153000000.0,18.845948485892656,Series A,2.0,Corporate/Other,9.0,,,,0
+Piramal Realty,2010,India,Other,150000000.0,18.826145858727198,Series A,2.0,Corporate/Other,5.0,,,,0
+Devoted Health,2017,United States,HealthTech,2620000000.0,21.686440155101096,Series F,7.0,Corporate/Other,9.0,,,,0
+Venari,2012,United States,Energy Tech,2600000000.0,21.678777282358464,Deadpooled,0.0,Corporate/Other,2.0,,,,0
+Driftwood LNG,2016,United States,Energy Tech,2500000000.0,21.639556569220566,Late Stage,9.0,Corporate/Other,3.0,,,,0
+Flexport,2013,United States,Other,2500000000.0,21.639556569220566,Series E,6.0,VC,11.0,,,,0
+SambaNova Systems,2017,United States,Other,2480000000.0,21.631524397526526,Series F,7.0,VC,9.0,,,,0
+Digital Bridge Holdings,2013,United States,Enterprise Infrastructure,2480000000.0,21.631524397526526,Series C,4.0,Corporate/Other,5.0,,,,0
+Lambda AI,2012,United States,Other,2440000000.0,21.61526387666136,Series E,6.0,VC,14.0,,,,0
+Groq,2016,United States,Other,2420000000.0,21.60703337752823,Series E,6.0,Corporate/Other,10.0,,,,0
+Thrasio,2018,United States,Retail,3400000000.0,21.947041268862645,Series D,5.0,Corporate/Other,3.0,,,,0
+Ramp,2019,United States,FinTech,3220000000.0,21.892647196813286,Series F,7.0,VC,7.0,,,,0
+CFS,2018,United States,Other,2930000000.0,21.798268260316686,Series B,3.0,VC,7.0,,,,0
+Wonder,2016,United States,Consumer,2830000000.0,21.763542548954913,Series D,5.0,Corporate/Other,10.0,,,,0
+Verily,2015,United States,HealthTech,2800000000.0,21.752885254484713,Series D,5.0,Corporate/Other,11.0,,,,0
+Kalshi,2019,United States,FinTech,2800000000.0,21.752885254484713,Series F,7.0,VC,7.0,,,,0
+Uber Freight,2017,United States,Other,2780000000.0,21.74571676500867,Series B,3.0,Corporate/Other,4.0,,,,0
+Crusoe,2018,United States,Energy Tech,2770000000.0,21.74211315750667,Series E,6.0,VC,8.0,,,,0
+Brown & Brown Quality Care,2020,United States,HealthTech,1730000000.0,21.271387246034134,Series D,5.0,Unknown,1.0,,,,0
+Faire,2017,United States,Retail,1700000000.0,21.253894088596816,Series I,10.0,VC,8.0,,,,0
+CloudKitchens,2016,United States,Consumer,1250000000.0,20.94640938906062,Series E,6.0,VC,5.0,,,,0
+ElevateBio,2018,United States,HealthTech,1250000000.0,20.94640938906062,Series D,5.0,VC,5.0,,,,0
+Argo AI,2016,United States,Mobility,3700000000.0,22.03159865686686,Deadpooled,0.0,Corporate/Other,5.0,,,,0
+Shield AI,2015,United States,Other,3520000000.0,21.981726826840507,Series G,8.0,Corporate/Other,11.0,,,,0
+Wow Momo,2008,India,Consumer,179000000.0,19.00289636939162,Series D,5.0,Corporate/Other,17.0,,,,0
+Niyo,2015,India,FinTech,179000000.0,19.00289636939162,Series C,4.0,Corporate/Other,8.0,,,,0
+MSEI,2008,India,FinTech,174000000.0,18.974565862925928,Series D,5.0,Corporate/Other,17.0,,,,0
+Servify,2015,India,Consumer,173000000.0,18.9688021582424,Series D,5.0,Corporate/Other,10.0,,,,0
+Goldi Solar,2011,India,Energy Tech,172000000.0,18.963005040591682,Series A,2.0,Corporate/Other,14.0,,,,0
+LEAD School,2012,India,EdTech,172000000.0,18.963005040591682,Series E,6.0,VC,13.0,,,,0
+boAt,2016,India,Consumer,171000000.0,18.95717412031489,Series C,4.0,VC,8.0,,,,0
+Khatabook,2018,India,FinTech,187000000.0,19.046619180166456,Series C,4.0,Corporate/Other,3.0,,,,0
+Open,2017,India,FinTech,186000000.0,19.04125723705382,Series D,5.0,Corporate/Other,5.0,,,,0
+Agrostar,2013,India,Retail,186000000.0,19.04125723705382,Series E,6.0,Corporate/Other,12.0,,,,0
+Hector Beverages,2009,India,Consumer,185000000.0,19.035866388448003,Series D,5.0,VC,13.0,,,,0
+Medikabazaar,2014,India,HealthTech,185000000.0,19.035866388448003,Series D,5.0,Corporate/Other,8.0,,,,0
+ARISE IIP,2010,India,Other,185000000.0,19.035866388448003,Series D,5.0,Corporate/Other,15.0,,,,0
+CleverTap,2013,India,Enterprise Applications,182000000.0,19.019517250535575,Series D,5.0,Corporate/Other,9.0,,,,0
+Snapmint,2017,India,FinTech,181000000.0,19.01400759475496,Series B,3.0,VC,8.0,,,,0
+Scale AI,2016,United States,Other,15900000000.0,23.48958494623549,Series G,8.0,Corporate/Other,9.0,,,,0
+Anduril,2017,United States,Other,11300000000.0,23.148068562753203,Series H,9.0,VC,9.0,,,,0
+Stripe,2010,United States,FinTech,9810000000.0,23.00666811062562,Series I,10.0,Corporate/Other,14.0,,,,0
+Gopuff,2013,United States,Retail,5140000000.0,22.360318916608037,Series D,5.0,Corporate/Other,9.0,,,,0
+Fanatics,2011,United States,Retail,4850000000.0,22.302244542101988,Series G,8.0,VC,11.0,,,,0
+Kuro Games,2014,China,Other,,,Acquired,3.0,Unknown,10.0,,,-,1
+Akasa Air,2020,India,Consumer,188000000.0,19.05195252611337,Series B,3.0,VC,5.0,,,,0
+M2P Fintech,2014,India,FinTech,188000000.0,19.05195252611337,Series D,5.0,VC,11.0,,,,0
+Ummeed Housing Finance,2016,India,FinTech,150000000.0,18.826145858727198,Series F,7.0,Corporate/Other,9.0,,,,0
+OpenAI,2015,United States,Other,180000000000.0,25.916222687842176,Series F,7.0,VC,11.0,,,,0
+Anthropic,2021,United States,Other,132000000000.0,25.60606775954036,Series H,9.0,VC,5.0,,,,0
+Waymo,2009,United States,Mobility,27100000000.0,24.02279956486897,Series D,5.0,Corporate/Other,17.0,,,,0
+Databricks,2013,United States,Enterprise Applications,20200000000.0,23.728948441403077,Series L,12.0,Corporate/Other,13.0,,,,0
+Prometheus AI,2018,United States,Other,18200000000.0,23.624687431084105,Series B,3.0,Corporate/Other,8.0,,,,0
+Juul Labs,2017,United States,Consumer,16300000000.0,23.51443094482048,Series F,7.0,Corporate/Other,6.0,,,,0
+Pragati Group,2010,India,Other,200000000.0,19.11382792951231,Late Stage,9.0,VC,13.0,,,,0
+Porter,2014,India,Other,198000000.0,19.103777593709314,Series F,7.0,VC,12.0,,,,0
+Pocket FM,2018,India,Consumer,197000000.0,19.098714291778403,Series D,5.0,Corporate/Other,6.0,,,,0
+CommerceIQ,2012,India,Enterprise Applications,196000000.0,19.093625222296833,Series D,5.0,Corporate/Other,10.0,,,,0
+HomeLane,2014,India,Retail,194000000.0,19.083368722182243,Series F,7.0,Corporate/Other,11.0,,,,0
+Rupeek,2015,India,FinTech,194000000.0,19.083368722182243,Series F,7.0,Corporate/Other,9.0,,,,0
+Apna,2019,India,Consumer,194000000.0,19.083368722182243,Series C,4.0,Corporate/Other,2.0,,,,0
+Mango Animate,2019,China,Enterprise Applications,,,Acquired,3.0,Unknown,7.0,,,-,1
+EatSure,2011,India,Consumer,214000000.0,19.181486577659022,Series D,5.0,Corporate/Other,9.0,,,,0
+GlobalBees,2021,India,Retail,210000000.0,19.162618093443648,Series B,3.0,VC,4.0,,,,0
+Vivriti Capital,2017,India,FinTech,205000000.0,19.138520541980732,Series D,5.0,Corporate/Other,7.0,,,,0
+LeadSquared,2011,India,Enterprise Applications,204000000.0,19.13363055671045,Series C,4.0,VC,11.0,,,,0
+Jupiter,2019,India,FinTech,201000000.0,19.118815470998474,Series C,4.0,VC,6.0,,,,0
+JSW Motors,2019,India,Mobility,201000000.0,19.118815470998474,Series D,5.0,Corporate/Other,5.0,,,,0
+Battery Smart,2019,India,Mobility,157000000.0,18.871756369682007,Series B,3.0,Corporate/Other,7.0,,,,0
+WiZ,2015,China,High Tech,,,Acquired,3.0,Unknown,4.0,,,-,1
+Denza,2010,China,Energy Tech,,,Acquired,3.0,Unknown,12.0,,,-,1
+5GenCare,2020,China,Other,,,Acquired,3.0,Unknown,4.0,,,-,1
+Moneyview,2014,India,FinTech,215000000.0,19.186148590743098,Series E,6.0,Corporate/Other,11.0,,,,0
+Iscon Balaji Foods,2012,India,Consumer,215000000.0,19.186148590743098,Series A,2.0,Corporate/Other,14.0,,,,0
+Access Healthcare,2011,India,HealthTech,215000000.0,19.186148590743098,Series A,2.0,VC,14.0,,,,0
+Arya.ag,2013,India,Retail,169000000.0,18.945409278804508,Series D,5.0,Corporate/Other,13.0,,,,0
+Fi,2019,India,FinTech,169000000.0,18.945409278804508,Series C,4.0,VC,3.0,,,,0
+Curefoods,2020,India,Consumer,167000000.0,18.933504376369054,Series D,5.0,VC,5.0,,,,0
+Lava International,2009,India,Consumer,165000000.0,18.92145603792546,Series B,3.0,Corporate/Other,12.0,,,,0
+Juspay,2012,India,FinTech,161000000.0,18.896914929159916,Series D,5.0,Corporate/Other,14.0,,,,0
+Square Yards,2014,India,Other,160000000.0,18.8906843794481,Series C,4.0,VC,12.0,,,,0
+Wonder Home Finance,2017,India,FinTech,159000000.0,18.884414766473814,Series C,4.0,VC,9.0,,,,0
+Upstox,2009,India,FinTech,220000000.0,19.20913810886209,Series C,4.0,Corporate/Other,13.0,,,,0
+SBI Payment Services,2019,India,FinTech,218000000.0,19.20000562534052,Series D,5.0,Corporate/Other,0.0,,,,0
+Leap,2019,India,EdTech,218000000.0,19.20000562534052,Series E,6.0,VC,6.0,,,,0
+Rivigo,2014,India,Other,314000000.0,19.56490354705724,Series H,9.0,Corporate/Other,8.0,,,,0
+Bizongo,2015,India,Other,307000000.0,19.5423583088088,Series E,6.0,Corporate/Other,10.0,,,,0
+CoinSwitch,2017,India,FinTech,302000000.0,19.525937578650403,Series C,4.0,Corporate/Other,4.0,,,,0
+Hindustan Ports,2008,India,Other,300000000.0,19.519293035953808,Series D,5.0,Corporate/Other,14.0,,,,0
+MoEngage,2014,India,Enterprise Applications,299000000.0,19.51595413469944,Series F,7.0,VC,11.0,,,,0
+Bright LifeCare,2011,India,HealthTech,229000000.0,19.249232565885325,Series H,9.0,Corporate/Other,15.0,,,,0
+Greaves Electric Mobility,2008,India,Mobility,226000000.0,19.23604556166134,Series B,3.0,Corporate/Other,15.0,,,,0
+Bounce Infinity,2014,India,Mobility,226000000.0,19.23604556166134,Series F,7.0,VC,11.0,,,,0
+TSLC,2016,India,FinTech,225000000.0,19.23161096461314,Series B,3.0,Corporate/Other,5.0,,,,0
+Neo Wealth Management,2021,India,FinTech,224000000.0,19.2271566142836,Series C,4.0,Corporate/Other,5.0,,,,0
+BRND.ME,2021,India,Consumer,224000000.0,19.2271566142836,Series B,3.0,VC,4.0,,,,0
+DeHaat,2012,India,Retail,224000000.0,19.2271566142836,Series E,6.0,Corporate/Other,14.0,,,,0
+Country Delight,2015,India,Retail,221000000.0,19.213673264006914,Series E,6.0,Corporate/Other,11.0,,,,0
+Citroen,2019,India,Mobility,241000000.0,19.300307495604308,Series D,5.0,Corporate/Other,5.0,,,,0
+Hasura,2013,India,Enterprise Applications,239000000.0,19.291974114079885,Series C,4.0,Corporate/Other,9.0,,,,0
+K12 Techno Services,2010,India,EdTech,238000000.0,19.28778123583743,Series F,7.0,Corporate/Other,15.0,,,,0
+Shubham,2010,India,FinTech,237000000.0,19.283570703318816,Series E,6.0,Corporate/Other,14.0,,,,0
+Energy Efficiency Services,2009,India,Energy Tech,234000000.0,19.27083167759548,Late Stage,9.0,Corporate/Other,10.0,,,,0
+Practo,2008,India,HealthTech,231000000.0,19.25792827281507,Series D,5.0,Corporate/Other,14.0,,,,0
+Stanza Living,2017,India,Consumer,231000000.0,19.25792827281507,Series E,6.0,Corporate/Other,8.0,,,,0
+Captain Fresh,2019,India,Retail,231000000.0,19.25792827281507,Series C,4.0,Corporate/Other,7.0,,,,0
+By Aliens,2018,China,Other,,,Acquired,3.0,Unknown,6.0,,,-,1
+BrowserStack,2011,India,Enterprise Applications,253000000.0,19.348900050644364,Series B,3.0,Corporate/Other,10.0,,,,0
+Fibe,2015,India,FinTech,250000000.0,19.33697147982652,Series F,7.0,VC,10.0,,,,0
+Annapurna Finance,2009,India,FinTech,248000000.0,19.328939308161516,Series F,7.0,VC,17.0,,,,0
+Classplus,2015,India,EdTech,247000000.0,19.324898898640836,Series D,5.0,Corporate/Other,9.0,,,,0
+CoinDCX,2018,India,FinTech,247000000.0,19.324898898640836,Series D,5.0,VC,7.0,,,,0
+Neo Wealth and Asset Management,2021,India,FinTech,246000000.0,19.320842097961677,Series C,4.0,Corporate/Other,5.0,,,,0
+Yubi,2020,India,FinTech,241000000.0,19.300307495604308,Series B,3.0,VC,5.0,,,,0
+ACKO,2016,India,FinTech,598000000.0,20.209101313587148,Series E,6.0,VC,9.0,,,,0
+Rebel Foods,2010,India,Consumer,587000000.0,20.190535379495948,Series G,8.0,VC,15.0,,,,0
+Cengage India,2011,India,EdTech,525000000.0,20.078908822460658,Series D,5.0,Corporate/Other,12.0,,,,0
+OneCard,2019,India,FinTech,262000000.0,19.383855065542164,Series D,5.0,Corporate/Other,6.0,,,,0
+Hike,2012,India,Consumer,261000000.0,19.380030969118383,Series D,5.0,Corporate/Other,10.0,,,,0
+Lendingkart,2014,India,FinTech,260000000.0,19.376192192825954,Series E,6.0,Corporate/Other,11.0,,,,0
+Finova Capital,2015,India,FinTech,259000000.0,19.372338623524815,Series E,6.0,VC,9.0,,,,0
+Elan,2013,India,Other,256000000.0,19.360688006350088,Late Stage,9.0,Corporate/Other,11.0,,,,0
+Ekart,2009,India,Other,256000000.0,19.360688006350088,Series D,5.0,Corporate/Other,9.0,,,,0
+Euler Motors,2018,India,Mobility,254000000.0,19.352844828919817,Series E,6.0,Corporate/Other,8.0,,,,0
+IIFL Home Loans,2009,India,FinTech,283000000.0,19.46095745914108,Series D,5.0,Corporate/Other,16.0,,,,0
+Mindtickle,2012,India,Enterprise Applications,281000000.0,19.45386523085674,Series E,6.0,Corporate/Other,9.0,,,,0
+Hinduja Leyland Finance,2008,India,FinTech,276000000.0,19.435911427304614,Series C,4.0,VC,14.0,,,,0
+Veritas,2015,India,FinTech,273000000.0,19.424982356812237,Series G,8.0,Corporate/Other,9.0,,,,0
+Apothecon Pharmaceuticals,2010,India,HealthTech,270000000.0,19.413932520666354,Late Stage,9.0,VC,16.0,,,,0
+Mintifi,2017,India,FinTech,270000000.0,19.413932520666354,Series E,6.0,Corporate/Other,7.0,,,,0
+Whatfix,2013,India,Enterprise Applications,266000000.0,19.39900687050537,Series E,6.0,VC,11.0,,,,0
+Jumbotail,2015,India,Retail,263000000.0,19.38766459394432,Series D,5.0,Corporate/Other,10.0,,,,0
+EE,2012,United Kingdom,Other,,,Acquired,3.0,Unknown,8.0,19000000000,02/04/2015,,1
+Postman,2014,India,Enterprise Applications,434000000.0,19.888555094368826,Series D,5.0,Corporate/Other,7.0,,,,0
+MG Motor India,2017,India,Mobility,431000000.0,19.88161865038821,Late Stage,9.0,Corporate/Other,7.0,,,,0
+Eightfold,2016,India,Enterprise Applications,410000000.0,19.831667720101652,Series E,6.0,Corporate/Other,8.0,,,,0
+Table Space,2017,India,Other,402000000.0,19.811962649070857,Series D,5.0,Corporate/Other,7.0,,,,0
+MPL,2018,India,Consumer,401000000.0,19.80947198776461,Series E,6.0,Corporate/Other,8.0,,,,0
+Glance,2019,India,Consumer,390000000.0,19.781657299652068,Series D,5.0,Corporate/Other,8.0,,,,0
+Express Vpn,2009,United Kingdom,Enterprise Infrastructure,,,Acquired,3.0,Unknown,8.0,936000000,09/13/2021,,1
+ElasticRun,2014,India,Other,462000000.0,19.951075451210514,Series E,6.0,VC,8.0,,,,0
+Bira 91,2015,India,Consumer,457000000.0,19.940193951046663,Series D,5.0,Corporate/Other,8.0,,,,0
+Dunzo,2014,India,Retail,452000000.0,19.929192740008894,Deadpooled,0.0,Corporate/Other,9.0,,,,0
+Ampin Energy Transition,2016,India,Energy Tech,448000000.0,19.920303792611403,Series D,5.0,Corporate/Other,8.0,,,,0
+Navi,2012,India,FinTech,445000000.0,19.913584842377706,Series B,3.0,VC,13.0,,,,0
+Hindustan Powerprojects,2008,India,Energy Tech,439000000.0,19.90000997331735,Late Stage,9.0,Corporate/Other,8.0,,,,0
+Perfios,2008,India,FinTech,435000000.0,19.89085659135181,Series D,5.0,Corporate/Other,17.0,,,,0
+Signal,2018,United States,Enterprise Infrastructure,50000000.0,17.72753358339242,Seed,1.0,Unknown,0.0,,,,0
+VoltaGrid,2020,United States,Energy Tech,1080000000.0,20.800226879008466,Series E,6.0,VC,6.0,,,,0
+EnerVenue,2020,United States,Energy Tech,1080000000.0,20.800226879008466,Series C,4.0,VC,6.0,,,,0
+Tradeshift,2010,United States,Enterprise Applications,1240000000.0,20.93837721736981,Series G,8.0,Corporate/Other,13.0,,,,0
+Dataminr,2009,United States,Enterprise Applications,1240000000.0,20.93837721736981,Series F,7.0,Corporate/Other,16.0,,,,0
+Form Energy,2017,United States,Energy Tech,1220000000.0,20.92211669651125,Series F,7.0,Corporate/Other,8.0,,,,0
+KoBold Metals,2018,United States,Other,1220000000.0,20.92211669651125,Series D,5.0,Corporate/Other,7.0,,,,0
+Applied Intuition,2017,United States,Mobility,1200000000.0,20.9055873945737,Series F,7.0,Corporate/Other,8.0,,,,0
+CoinNess,2017,China,Other,,,Series A,2.0,VC,2.0,,,,0
+Microfun,2009,China,Other,,,Series A,2.0,Corporate/Other,6.0,,,,0
+Baseus,2011,China,Other,,,Series A,2.0,VC,12.0,,,,0
+WiFi,2013,China,Other,62600000.0,17.952275852044767,Series A,2.0,VC,8.0,,,,0
+Plaud.ai,2021,China,Retail,5000000.0,15.424948670398354,Series A,2.0,VC,8.0,,,,0
+Thundersoft,2008,China,High Tech,,,Seed,1.0,VC,6.0,,,,0
+Oxford Space Systems,2013,United Kingdom,Other,31000000.0,17.249497794707484,Series A,2.0,Unknown,11.0,,,,0
+BeatStars,2008,United States,Consumer,10000000.0,16.118095750958314,Series A,2.0,Unknown,12.0,,,,0
+Velotrade,2015,China,FinTech,,,Seed,1.0,VC,6.0,,,,0
+Ddpai,2013,China,Consumer,1520000.0,14.23422155071698,Seed,1.0,VC,3.0,,,,0
+ViaBTC,2016,China,High Tech,2910000.0,14.883663982790228,Series A,2.0,Corporate/Other,8.0,,,,0
+Zhiyun,2014,China,Retail,,,Seed,1.0,VC,9.0,,,,0
+Casetify,2011,China,Retail,,,Series A,2.0,VC,10.0,,,,0
+BioMap,2020,China,HealthTech,,,Series A,2.0,VC,1.0,,,,0
+Savvy Navvy,2017,United Kingdom,Other,4600000.0,15.341567078850604,Seed,1.0,Unknown,8.0,,,,0
+BTSE,2018,United Kingdom,FinTech,22000000.0,16.906553056777135,Series A,2.0,Unknown,3.0,,,,0
+HONOR,2013,China,Other,,,Seed,1.0,Corporate/Other,11.0,,,,0
+Greenliant,2010,China,Other,,,Seed,1.0,VC,11.0,,,,0
+Ulanzi,2015,China,Retail,,,Series A,2.0,VC,7.0,,,,0
+R2Games,2010,China,Other,,,Series A,2.0,Corporate/Other,8.0,,,,0
+BitMEX,2014,China,FinTech,,,Seed,1.0,Corporate/Other,8.0,,,,0
+EMEET,2016,China,Retail,,,Series A,2.0,VC,8.0,,,,0
+MyToken,2017,China,FinTech,,,Acquired,3.0,Unknown,2.0,,,-,1
+GMR Energy Trading,2008,India,Energy Tech,200000000.0,19.11382792951231,Series D,5.0,Unknown,2.0,,,,0
+IRESH Consultants,2021,India,Other,150000000.0,18.826145858727198,Series D,5.0,Unknown,5.0,,,,0
+JioHotstar,2015,India,Other,,,Acquired,3.0,Unknown,8.0,,03/23/2019,,1
+Great Learning,2013,India,EdTech,,,Acquired,3.0,Unknown,8.0,,07/25/2021,,1
+Indian Oil Adani Gas,2013,India,Energy Tech,156000000.0,18.86536657162407,Series D,5.0,Unknown,12.0,,,,0

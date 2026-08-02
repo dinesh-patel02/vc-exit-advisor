@@ -1,0 +1,155 @@
+{
+  "best_model": "RandomForest",
+  "numeric_features": [
+    "log_funding",
+    "company_age_at_last_funding",
+    "founded_year"
+  ],
+  "categorical_features": [
+    "country",
+    "sector_clean",
+    "investor_type"
+  ],
+  "excluded_leakage_columns": [
+    "company_stage",
+    "acquisition_price_usd",
+    "acquisition_date",
+    "ipo_date",
+    "stage_ord"
+  ],
+  "target": "high_outcome",
+  "n_train_rows": 856,
+  "n_test_rows": 214,
+  "results": [
+    {
+      "model": "Logistic",
+      "test_auc": 0.719,
+      "test_accuracy": 0.6589,
+      "precision": 0.6322,
+      "recall": 0.5729,
+      "f1": 0.6011,
+      "confusion_matrix": [
+        [
+          86,
+          32
+        ],
+        [
+          41,
+          55
+        ]
+      ],
+      "cv_mean_auc": 0.7416,
+      "cv_std_auc": 0.0264
+    },
+    {
+      "model": "kNN",
+      "test_auc": 0.7301,
+      "test_accuracy": 0.6589,
+      "precision": 0.642,
+      "recall": 0.5417,
+      "f1": 0.5876,
+      "confusion_matrix": [
+        [
+          89,
+          29
+        ],
+        [
+          44,
+          52
+        ]
+      ],
+      "cv_mean_auc": 0.7455,
+      "cv_std_auc": 0.0157
+    },
+    {
+      "model": "DecisionTree",
+      "test_auc": 0.6814,
+      "test_accuracy": 0.6682,
+      "precision": 0.6068,
+      "recall": 0.7396,
+      "f1": 0.6667,
+      "confusion_matrix": [
+        [
+          72,
+          46
+        ],
+        [
+          25,
+          71
+        ]
+      ],
+      "cv_mean_auc": 0.7353,
+      "cv_std_auc": 0.0112
+    },
+    {
+      "model": "RandomForest",
+      "test_auc": 0.7581,
+      "test_accuracy": 0.6869,
+      "precision": 0.6706,
+      "recall": 0.5938,
+      "f1": 0.6298,
+      "confusion_matrix": [
+        [
+          90,
+          28
+        ],
+        [
+          39,
+          57
+        ]
+      ],
+      "cv_mean_auc": 0.7658,
+      "cv_std_auc": 0.026
+    },
+    {
+      "model": "MLP",
+      "test_auc": 0.7342,
+      "test_accuracy": 0.6636,
+      "precision": 0.6364,
+      "recall": 0.5833,
+      "f1": 0.6087,
+      "confusion_matrix": [
+        [
+          86,
+          32
+        ],
+        [
+          40,
+          56
+        ]
+      ],
+      "cv_mean_auc": 0.7081,
+      "cv_std_auc": 0.0458
+    }
+  ],
+  "category_options": {
+    "country": [
+      "China",
+      "India",
+      "United Kingdom",
+      "United States"
+    ],
+    "sector_clean": [
+      "Consumer",
+      "EdTech",
+      "Energy Tech",
+      "Enterprise Applications",
+      "Enterprise Infrastructure",
+      "FinTech",
+      "Food and Agriculture Tech",
+      "HealthTech",
+      "High Tech",
+      "Life Sciences",
+      "Mobility",
+      "Other",
+      "Retail"
+    ],
+    "investor_type": [
+      "Angel",
+      "Corporate/Other",
+      "PE",
+      "Unknown",
+      "VC"
+    ]
+  }
+}

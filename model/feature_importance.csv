@@ -1,0 +1,26 @@
+feature,importance
+founded_year,0.371235862286923
+log_funding,0.22658563336252668
+company_age_at_last_funding,0.12040142633436468
+country_India,0.05515042868226641
+country_China,0.03722053997785166
+investor_type_Corporate/Other,0.02241602803252696
+country_United States,0.020311357050441604
+investor_type_VC,0.017677316335456102
+sector_clean_FinTech,0.016107682990038733
+sector_clean_Consumer,0.015593164474109173
+sector_clean_Other,0.015382738572604953
+sector_clean_Enterprise Applications,0.01145076853752293
+country_United Kingdom,0.010947918304730403
+investor_type_Unknown,0.009967459033230253
+sector_clean_Retail,0.009762011146230296
+sector_clean_Enterprise Infrastructure,0.007157226669900058
+sector_clean_Energy Tech,0.006432029900274705
+sector_clean_High Tech,0.005979863063299256
+sector_clean_Food and Agriculture Tech,0.0055852164327507
+sector_clean_HealthTech,0.005582418867791354
+sector_clean_Life Sciences,0.004300481292905229
+sector_clean_Mobility,0.002719636624895547
+sector_clean_EdTech,0.001847053292570513
+investor_type_Angel,0.00018573873478865374
+investor_type_PE,0.0
